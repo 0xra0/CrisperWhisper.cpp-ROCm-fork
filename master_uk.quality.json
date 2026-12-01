@@ -1,0 +1,2928 @@
+{
+  "version": "1.1",
+  "source_cues": 1072,
+  "translated_cues": 1072,
+  "llm_mode": "all",
+  "llm_model": "gemma4-hauhau-uk",
+  "llm_checked_cues": 1072,
+  "llm_failed_batches": [],
+  "deterministic_issue_count": 12,
+  "quality_issue_count": 193,
+  "severity_counts": {
+    "high": 5,
+    "medium": 138,
+    "low": 50
+  },
+  "issues": [
+    {
+      "cue": 13,
+      "start": 202.66,
+      "end": 204.039,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation"
+      ],
+      "message": "The source 'rainwater cutter set' (likely a transcription error for 'gutter set') refers to the gutter system. The Ukrainian 'системи водостоків' is plural and doesn't match the singular 'the' in the context of the sentence flow.",
+      "source_text": "rainwater cutter set",
+      "text": "системи водостоків.",
+      "suggested_uk": "комплекту водостоків."
+    },
+    {
+      "cue": 17,
+      "start": 217.42,
+      "end": 222.46,
+      "timestamp": "00:03:37,420 --> 00:03:42,460",
+      "severity": "medium",
+      "code": "UNBALANCED_BRACKETS",
+      "source": "deterministic",
+      "message": "Unbalanced brackets in translated cue.",
+      "text": "в інше місце. Тож це єдине, що ще залишилося зробити з задньої частини,["
+    },
+    {
+      "cue": 20,
+      "start": 228.3,
+      "end": 230.783,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "'Фронтенд' is a technical term used in web development. In construction/DIY context, it's better to use 'передня частина' or 'фасад'.",
+      "source_text": "on the front end. So I'm gonna start",
+      "text": "над фронтендом. Тож я почну",
+      "suggested_uk": "над передньою частиною. Тож я почну"
+    },
+    {
+      "cue": 21,
+      "start": 231.74,
+      "end": 233.63,
+      "severity": "high",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation",
+        "broken Ukrainian grammar"
+      ],
+      "message": "The translation 'це відео' (this video) is a literal translation of 'this off with this video' but loses the meaning of 'starting off'. The sentence 'I'm gonna start this off with this video' means 'I'm going to start [the work/process] with this video'.",
+      "source_text": "this off with this video.",
+      "text": "це відео.",
+      "suggested_uk": "цю роботу з цього відео."
+    },
+    {
+      "cue": 24,
+      "start": 242.08,
+      "end": 247.37,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "mistranslation"
+      ],
+      "message": "The translation 'мені щойно зробив' is grammatically incorrect and nonsensical in Ukrainian. It should be 'мені потрібно зробити' (what I basically just need to do is...)",
+      "source_text": "To bring you into the loop, what I basically just need to do is, well, everything",
+      "text": "Щоб ввести вас у курс справи, по суті, мені щойно зробив, ну, усе,",
+      "suggested_uk": "ввести вас у курс справи: по суті, мені потрібно зробити все,"
+    },
+    {
+      "cue": 25,
+      "start": 247.37,
+      "end": 250.473,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "'На задньому плані' is a literal translation of 'back end' (theatre/background). In technical/construction context, it refers to the rear part of the structure or the back end of the project. Given the context of foundation, 'ззаду' or 'в задній частині' is more appropriate.",
+      "source_text": "I did on the back end, the entire foundation,",
+      "text": "все, що робив на задньому плані, весь фундамент,",
+      "suggested_uk": "що я зробив ззаду, весь фундамент,"
+    },
+    {
+      "cue": 29,
+      "start": 260.14,
+      "end": 264.6,
+      "timestamp": "00:04:20,140 --> 00:04:24,600",
+      "severity": "medium",
+      "code": "REPEATED_WORD",
+      "source": "deterministic",
+      "message": "Repeated adjacent word: “перед”.",
+      "text": "цієї всієї справи перед перед будівлею, окрім того місця, де"
+    },
+    {
+      "cue": 29,
+      "start": 260.14,
+      "end": 264.6,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "'Цієї всієї справи' is a bit too colloquial/vague for 'that business' in this context. However, the main issue is the repetition of 'перед' (перед перед) caused by the translation of 'in front of' and the previous cue's structure.",
+      "source_text": "have any of that business going on in front of the building apart from where the",
+      "text": "цієї всієї справи перед перед будівлею, окрім того місця, де",
+      "suggested_uk": "цієї всієї конструкції перед будівлею, окрім того місця, де"
+    },
+    {
+      "cue": 34,
+      "start": 281.12,
+      "end": 285.12,
+      "timestamp": "00:04:41,120 --> 00:04:45,120",
+      "severity": "medium",
+      "code": "REPEATED_WORD",
+      "source": "deterministic",
+      "message": "Repeated adjacent word: “вже”.",
+      "text": "якщо ви стежите за мною вже вже дуже давно, то ви знаєте, що я зробив"
+    },
+    {
+      "cue": 34,
+      "start": 281.12,
+      "end": 285.12,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "Double 'вже' (вже вже) is a typo/repetition.",
+      "source_text": "if you guys have been following me along since forever, then you know what I did",
+      "text": "якщо ви стежите за мною вже вже дуже давно, то ви знаєте, що я зробив",
+      "suggested_uk": "якщо ви стежите за мною вже дуже давно, то ви знаєте, що я зробив"
+    },
+    {
+      "cue": 38,
+      "start": 297.5,
+      "end": 301.914,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "'В основному' is a literal translation of 'Basically' which sounds unnatural here. In this context, it should be 'По суті' or omitted. Also, 'та фундаментна стіна' is awkward; 'така фундаментна стіна' or just 'фундаментна стіна' is better.",
+      "source_text": "Basically, we have that foundation wall which extends downwards.",
+      "text": "В основному, у нас є та фундаментна стіна, що йде вниз.",
+      "suggested_uk": "По суті, у нас є така фундаментна стіна, що йде вниз."
+    },
+    {
+      "cue": 48,
+      "start": 336.1,
+      "end": 340.79,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation"
+      ],
+      "message": "The source says 'Gomes along the entire house', which is likely a transcription error for 'Goes along'. The Ukrainian translation 'Вона йде' (She/It goes) is correct for 'pipe', but the English source is garbled. However, the translation 'під землею' is fine, but the transition to the next cue is slightly disjointed due to the source error.",
+      "source_text": "underground. Gomes along the entire house,",
+      "text": "під землею. Вона йде вздовж усього будинку,",
+      "suggested_uk": "під землею. Вона йде вздовж усього будинку,"
+    },
+    {
+      "cue": 49,
+      "start": 341.0,
+      "end": 346.33,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation"
+      ],
+      "message": "The source says 'touches' (торкається), but the translation says 'проходить через' (passes through). This changes the meaning of the physical interaction.",
+      "source_text": "also touches the little crab box, and then",
+      "text": "також проходить через ту невелику коробку, а потім",
+      "suggested_uk": "також торкається тієї невеликої коробки, а потім"
+    },
+    {
+      "cue": 50,
+      "start": 347.42,
+      "end": 348.95,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "'виходить он там' is a literal and unnatural translation of 'ends up over there'. In this context, it should describe where the pipe/line ends up.",
+      "source_text": "ends up over there.",
+      "text": "виходить он там.",
+      "suggested_uk": "закінчується он там."
+    },
+    {
+      "cue": 64,
+      "start": 391.2,
+      "end": 393.72,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "'Відрізок фундаменту' is a literal translation of 'section of a foundation' that sounds unnatural in Ukrainian construction context. Better to use 'ділянка' or 'частина'.",
+      "source_text": "here, I want a new section of a foundation.",
+      "text": "від цієї точки, я хочу новий відрізок фундаменту.",
+      "suggested_uk": "від цієї точки, я хочу закласти нову частину фундаменту."
+    },
+    {
+      "cue": 71,
+      "start": 422.96,
+      "end": 426.88,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation"
+      ],
+      "message": "'Back end' and 'front end' in the context of a house/structure (referring to the rear and front of the property/house) are translated as 'задній план' and 'передній план', which means 'background' and 'foreground' in Ukrainian. It should refer to the rear/front of the building/lot.",
+      "source_text": "everything I did on the back end I need to also do on the front end.",
+      "text": "все, що я зробив на задньому плані, я маю зробити і на передньому плані.",
+      "suggested_uk": "все, що я зробив із задньою частиною, я маю зробити і з передньою."
+    },
+    {
+      "cue": 73,
+      "start": 430.88,
+      "end": 436.57,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "'Корінна порода' is a geological term (bedrock), but in the context of a game/creative process, 'основа' or 'базова порода' sounds more natural. However, 'корінна порода' is technically correct but sounds too much like a textbook. A better fit for a game context is 'базова порода'.",
+      "source_text": "summoning Sweden's bedrock into the mix.",
+      "text": "залучимо шведську корінну породу до справи.",
+      "suggested_uk": "залучимо шведську базову породу до справи."
+    },
+    {
+      "cue": 83,
+      "start": 464.18,
+      "end": 466.249,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "'Купа мотлоху' is a bit too literal for 'a bunch of junk' when referring to trees/nature. 'Просто непотріб' or 'просто сміття' would be more natural for describing useless trees.",
+      "source_text": "a bunch of junk. So we removed",
+      "text": "просто купа мотлоху. Тож ми прибрали",
+      "suggested_uk": "просто непотріб. Тож ми прибрали"
+    },
+    {
+      "cue": 98,
+      "start": 506.66,
+      "end": 511.46,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "'Підсунути' (to push/slide) is an unnatural way to describe placing a large amount of material like shavings against a wall. 'Підсипати' or 'насипати' is more appropriate for bulk material.",
+      "source_text": "to order another load of shavings because I want to bring the shavings",
+      "text": "замовити ще одну машину стружки, бо я хочу підсунути стружку",
+      "suggested_uk": "замовити ще одну машину стружки, бо я хочу насипати стружку"
+    },
+    {
+      "cue": 106,
+      "start": 538.76,
+      "end": 541.243,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation"
+      ],
+      "message": "'Make the connection' in this context refers to creating a physical connection/link (likely a path or road) to the access point, not just 'making an approach'. 'Зробимо з'єднання' or 'зробимо прохід' is better, but 'під'їзд' is too specific to vehicles if it's a path.",
+      "source_text": "How are we gonna make the connection",
+      "text": "Як ми зробимо під'їзд",
+      "suggested_uk": "Як ми зробимо прохід"
+    },
+    {
+      "cue": 109,
+      "start": 546.74,
+      "end": 552.15,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation"
+      ],
+      "message": "'Shavings' (деревна стружка/опилки) is not 'щебінь' (crushed stone/gravel). In the context of landscaping/construction, shavings usually refers to wood chips/mulch.",
+      "source_text": "Maybe we're gonna bring the shavings all the way up to the door. Maybe call",
+      "text": "Можливо, ми підвеземо щебінь прямо до дверей. Можливо, викличемо",
+      "suggested_uk": "Можливо, ми підвеземо стружку прямо до дверей. Можливо, викличемо"
+    },
+    {
+      "cue": 112,
+      "start": 563.34,
+      "end": 564.59,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "'але, мабуть,' is a bit clunky as a standalone fragment here. 'але, гадаю,' or just 'але,' would be more natural to connect with 'guess that's it'.",
+      "source_text": "but I",
+      "text": "але, мабуть,",
+      "suggested_uk": "але, гадаю,"
+    },
+    {
+      "cue": 123,
+      "start": 594.16,
+      "end": 598.64,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation"
+      ],
+      "message": "The speaker says 'bought the lathe' (a machine tool), but the translation says 'Leicht' (a brand/name). This is a phonetic misinterpretation of the source audio/text.",
+      "source_text": "And when I bought the Leicht inside the workshop, I buried the power line straight from",
+      "text": "І коли я купував Leicht у майстерні, я закопав лінію живлення прямо від",
+      "suggested_uk": "І коли я купував верстат у майстерні, я проклав лінію живлення прямо від"
+    },
+    {
+      "cue": 126,
+      "start": 604.94,
+      "end": 609.05,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "'Фундаментну части' is grammatically incorrect and unnatural. It should be 'частину фундаменту' or 'роботи з фундаментом'.",
+      "source_text": "be dug out while we're doing the foundation part. So I",
+      "text": "розкопають, коли ми будемо робити фундаментну части. Тож мені",
+      "suggested_uk": "розкопають, коли ми будемо робити фундамент. Тож мені"
+    },
+    {
+      "cue": 130,
+      "start": 1034.4,
+      "end": 1036.09,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation"
+      ],
+      "message": "The speaker is making a pun/joke about 'space' (empty space vs outer space). 'Space port' is a mistranslation of 'space' (empty area/space).",
+      "source_text": "Such a nice space port.",
+      "text": "Такий гарний космопорт.",
+      "suggested_uk": "Такий гарний простір."
+    },
+    {
+      "cue": 131,
+      "start": 1037.04,
+      "end": 1038.764,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation"
+      ],
+      "message": "The speaker is referring to the lack of physical space (room), not 'outer space' (космос).",
+      "source_text": "Too bad there's no space.",
+      "text": "Шкода, що там немає космосу.",
+      "suggested_uk": "Шкода, що там немає місця."
+    },
+    {
+      "cue": 135,
+      "start": 1063.42,
+      "end": 1066.67,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "The word 'чесно' (honestly) at the start of a sentence in this context sounds like a direct translation of a filler. In Ukrainian, 'чесно кажучи' or 'якщо чесно' is more natural, but since it's a fragment, it's better to use 'чесно кажучи' or adjust the flow.",
+      "source_text": "honestly. I mean with that guy, because the",
+      "text": "чесно. Тобто з цим хлопцем, бо",
+      "suggested_uk": "чесно кажучи. Тобто з цим хлопцем, бо"
+    },
+    {
+      "cue": 139,
+      "start": 1079.12,
+      "end": 1084.499,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "The phrase 'коріння від цієї точки' (roots from this point) is a literal translation of 'roots from this point'. In Ukrainian, it's more natural to say 'коріння в цій зоні' or 'коріння в межах цієї точки'.",
+      "source_text": "the roots from this point. So everything should be confined in this space, but",
+      "text": "коріння від цієї точки. Тож усе має бути в межах цього простору, але",
+      "suggested_uk": "коріння в цій зоні. Тож усе має бути в межах цього простору, але"
+    },
+    {
+      "cue": 145,
+      "start": 1099.06,
+      "end": 1104.1,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "grammar",
+        "unnatural wording"
+      ],
+      "message": "Grammatical error: 'жодних коріння' is incorrect. 'Коріння' is a singular collective noun in Ukrainian. It should be 'жодного коріння'.",
+      "source_text": "floor here, we did not have any root business inside the mix.",
+      "text": "підлогу тут, у суміші не було жодних коріння.",
+      "suggested_uk": "підлогу тут, у суміші не було жодного коріння."
+    },
+    {
+      "cue": 157,
+      "start": 1546.7,
+      "end": 1554.11,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "'Ось і все тій штуці' is a literal translation of 'So much for that thing' which sounds unnatural in Ukrainian. Better to use 'Прощай, ця штука' or 'З цією штукою скінчено'.",
+      "source_text": "So much for that thing. Maybe we can still save the water line.",
+      "text": "Ось і все тій штуці. Можливо, ми ще зможемо врятувати водопровід.",
+      "suggested_uk": "З цією штукою скінчено. Можливо, ми ще зможемо врятувати водопровід."
+    },
+    {
+      "cue": 163,
+      "start": 1610.56,
+      "end": 1612.63,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation",
+        "broken Ukrainian grammar"
+      ],
+      "message": "The translation 'плитка зникла' (tile disappeared) is a mistranslation of 'missing tiles' (tiles are missing/gone). Also, the sentence structure is broken across cues.",
+      "source_text": "tiles. Water line did not get",
+      "text": "плитка зникла. Лінія води не",
+      "suggested_uk": "плитки. Лінія води не"
+    },
+    {
+      "cue": 166,
+      "start": 1621.38,
+      "end": 1627.43,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation"
+      ],
+      "message": "'rain water cutter' is translated as 'дощовий зріз', which is nonsensical in this context. It likely refers to a rain water gutter (жолоб) or a specific part of the collector. Given the context of a water collector, 'дощовий жолоб' or simply 'збірник дощової води' is more appropriate.",
+      "source_text": "collector, rain water cutter. That thing got pretty badly destroyed.",
+      "text": "збірник, дощовий зріз. Ця штука була досить сильно зруйнована.",
+      "suggested_uk": "збірник дощової води. Ця штука була досить сильно зруйнована."
+    },
+    {
+      "cue": 197,
+      "start": 2254.96,
+      "end": 2256.39,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "Word order 'простягається також' is slightly unnatural for Ukrainian; 'також простягається' is better.",
+      "source_text": "mixture also extends",
+      "text": "суміш простягається також",
+      "suggested_uk": "суміш також простягається"
+    },
+    {
+      "cue": 201,
+      "start": 2264.46,
+      "end": 2270.92,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation"
+      ],
+      "message": "The phrase 'to wherever' in this context means 'to some unknown place/wherever it leads', not 'куди завгодно' (which sounds like 'anywhere you want'). 'Куди там' or 'куди завгодно далі' is more appropriate for a physical path.",
+      "source_text": "situation. So there's a little boulder line that goes under the building to wherever.",
+      "text": "ситуацію. Тож там є така лінія з валунів, що йде під будівлею куди завгодно.",
+      "suggested_uk": "ситуацію. Тож там є така лінія з валунів, що йде під будівлею куди там далі."
+    },
+    {
+      "cue": 203,
+      "start": 2273.14,
+      "end": 2275.6,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar"
+      ],
+      "message": "Double negation/clumsy construction 'це не проблеми немає'. Should be 'це не проблема' or 'немає проблем'.",
+      "source_text": "but no, that's not a problem. We're gonna probably",
+      "text": "але ні, це не проблеми немає. Ми, мабуть,",
+      "suggested_uk": "але ні, це не проблема. Ми, мабуть,"
+    },
+    {
+      "cue": 209,
+      "start": 2291.7,
+      "end": 2296.52,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "unnatural wording"
+      ],
+      "message": "The phrase 'опустимо заглибити його' is grammatically incorrect (two verbs together without proper conjugation/conjunction). It should be 'заглибимо його' or 'опустимо його'.",
+      "source_text": "that like and then take it down to some depth.",
+      "text": "таке, а потім опустимо заглибити його на певну глибину.",
+      "suggested_uk": "таке, а потім заглибимо його на певну глибину."
+    },
+    {
+      "cue": 212,
+      "start": 2303.66,
+      "end": 2305.246,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "mistranslation"
+      ],
+      "message": "The translation 'Зараз вона виглядає просто' is incomplete and doesn't match the source 'Right now it's just the'. The subject 'вона' (wall) is correct, but the structure is broken when combined with the next cue.",
+      "source_text": "Right now it's just the",
+      "text": "Зараз вона виглядає просто",
+      "suggested_uk": "Зараз вона просто"
+    },
+    {
+      "cue": 217,
+      "start": 2320.76,
+      "end": 2323.55,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation"
+      ],
+      "message": "The source 'whatever he could' means 'anything he could find/pick', whereas 'усе, що зміг' means 'everything he was able to'. This changes the meaning from selecting items to the ability to select.",
+      "source_text": "so he picked whatever he could,",
+      "text": "тож він узяв усе, що зміг,",
+      "suggested_uk": "тож він брав усе, що міг,"
+    },
+    {
+      "cue": 224,
+      "start": 2339.58,
+      "end": 2340.959,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "The phrase 'вона йде' (it goes) is a literal translation of English. In Ukrainian, when describing a shape or path, 'вона вигинається' or 'вона йде' is less natural than describing the movement of the wall's line.",
+      "source_text": "perspective, it goes",
+      "text": "ракурсу, вона йде",
+      "suggested_uk": "ракурсу, вона вигинається"
+    },
+    {
+      "cue": 232,
+      "start": 2410.3,
+      "end": 2414.921,
+      "timestamp": "00:40:10,300 --> 00:40:14,921",
+      "severity": "medium",
+      "code": "REPEATED_WORD",
+      "source": "deterministic",
+      "message": "Repeated adjacent word: “вбила”.",
+      "text": "Супер-Сестра зазвичай би мене вбила, вбила б мене, якби я заїхав на цей газон на"
+    },
+    {
+      "cue": 235,
+      "start": 2534.32,
+      "end": 2537.63,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording",
+        "mistranslation"
+      ],
+      "message": "The word 'way' is left untranslated in the middle of the sentence, making it look like a mistake.",
+      "source_text": "I would say this part actually went pretty good.",
+      "text": "Я б сказав, що ця частина way пройшла досить непогано.",
+      "suggested_uk": "Я б сказав, що ця частина пройшла досить непогано."
+    },
+    {
+      "cue": 239,
+      "start": 2547.66,
+      "end": 2548.91,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "wrong technical term",
+        "unnatural wording"
+      ],
+      "message": "'Yukarvan' is a misspelling/mishearing of 'hiab' or 'crane' (truck-mounted crane). In Ukrainian, 'юкарван' is not a term. It should be 'кран' or 'маніпулятор'.",
+      "source_text": "yukarvan lifted",
+      "text": "юкарвана піднялася",
+      "suggested_uk": "маніпулятора"
+    },
+    {
+      "cue": 251,
+      "start": 2584.3,
+      "end": 2586.11,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "grammar"
+      ],
+      "message": "The word 'коріння' (root/root system) is an uncountable noun in Ukrainian. Using 'кілька коріння' is grammatically incorrect. It should be 'кілька корінків' (small roots) or 'кілька корінь' (incorrect) or rephrased to 'через коріння'. Given the context of roots being obstacles, 'через коріння' or 'крізь коріння' is better, but 'кілька' requires a countable noun.",
+      "source_text": "through a couple of roots",
+      "text": "крізь кілька коріння",
+      "suggested_uk": "крізь кілька корінців"
+    },
+    {
+      "cue": 258,
+      "start": 2605.2,
+      "end": 2607.8,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "wrong technical term"
+      ],
+      "message": "The term 'millings' in the context of road/construction work refers to crushed stone or asphalt fragments. 'Цетві' is not a standard Ukrainian term for this; 'відсів' or 'щебень' would be more appropriate.",
+      "source_text": "I just moved the millings around here and there.",
+      "text": "Я просто розкидав цетві тут і там.",
+      "suggested_uk": "Я просто розкидав відсів тут і там."
+    },
+    {
+      "cue": 260,
+      "start": 2610.66,
+      "end": 2615.78,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar"
+      ],
+      "message": "The phrase 'проїжджаючи через цю зону' (driving through this area) is a gerund construction that doesn't fit well with the subject 'I' in this context of operating machinery. It sounds like a literal translation of 'going through'. Better to use 'проїжджаючи цим місцем' or 'рухаючись цим районом', but more importantly, the sentence structure is awkward.",
+      "source_text": "No problem whatsoever. Going through this area though, extremely close to the power",
+      "text": "Без проблем. Але проїжджаючи через цю зону, зовсім поруч із лінією",
+      "suggested_uk": "Без проблем. Але коли проїжджав цим місцем, зовсім поруч із лінією"
+    },
+    {
+      "cue": 261,
+      "start": 2615.84,
+      "end": 2619.978,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar"
+      ],
+      "message": "The word 'майже' (almost) is repeated twice in the source and the translation, which makes the Ukrainian sentence sound repetitive and clunky across the cue boundary. The flow is broken.",
+      "source_text": "line, I basically had to put the entire boom down and almost",
+      "text": "електропередач, мені довелося майже опустити всю стрілу і майже",
+      "suggested_uk": "електропередач, мені довелося майже опустити всю стрілу і"
+    },
+    {
+      "cue": 270,
+      "start": 2644.92,
+      "end": 2647.14,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "grammar"
+      ],
+      "message": "The word 'підніжжя' (foothills/base) is neuter, but 'цей' is masculine. For a concrete ledge/step, 'підніжка' (feminine) or 'уступ' (masculine) is better. Given the context of construction, 'бетонний уступ' is more natural.",
+      "source_text": "that concrete ledge on this side.",
+      "text": "цей бетонний підніжжя з цього боку.",
+      "suggested_uk": "цей бетонний уступ з цього боку."
+    },
+    {
+      "cue": 279,
+      "start": 2798.92,
+      "end": 2804.53,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "wrong technical term"
+      ],
+      "message": "'Mass switch' in the context of electrical systems (likely a master switch) is translated as 'масовий перемикач', which is a literal and incorrect translation. It should be 'головний вимикач' or 'майстер-вимикач'.",
+      "source_text": "I'm gonna see if I have a spare mass switch.",
+      "text": "Подивлюся, чи є в мене запасний масовий перемикач.",
+      "suggested_uk": "Подивлюся, чи є в мене запасний головний вимикач."
+    },
+    {
+      "cue": 283,
+      "start": 2811.24,
+      "end": 2812.71,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "While 'Вона постійно увімкнена' is grammatically correct, in the context of a switch/device being 'on', 'Вона постійно працює' or 'Вона постійно ввімкнена' is more natural, but 'увімкнена' is acceptable. However, the term 'масовий перемикач' in 279 makes the whole sequence feel slightly off.",
+      "source_text": "It's constantly on.",
+      "text": "Вона постійно увімкнена.",
+      "suggested_uk": "Вона постійно увімкнена."
+    },
+    {
+      "cue": 288,
+      "start": 2827.98,
+      "end": 2829.842,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar"
+      ],
+      "message": "The sentence structure 'тримати постійно ввімкненим цей замаслений шматок ганчір'я' is slightly awkward due to the word order. It is better to say 'тримати цей замаслений шматок ганчір'я постійно ввімкненим'.",
+      "source_text": "power on that piece of oily",
+      "text": "ввімкненим цей замаслений",
+      "suggested_uk": "ввімкненим цей замаслений"
+    },
+    {
+      "cue": 292,
+      "start": 2881.96,
+      "end": 2885.04,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "grammar"
+      ],
+      "message": "Incorrect case usage. 'Використати як' requires the accusative case (що?), not the instrumental (чим?).",
+      "source_text": "Maybe we can use it as a Christmas decoration.",
+      "text": "Може, використаємо його як різдвяною прикрасою.",
+      "suggested_uk": "Може, використаємо його як різдвяну прикрасу."
+    },
+    {
+      "cue": 293,
+      "start": 2885.1,
+      "end": 2888.203,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural"
+      ],
+      "message": "The translation 'воно видає такий звук' is a bit clunky for 'makes a lot of those jingle bell sounds'.",
+      "source_text": "Sure makes a lot of those jingle bell sounds.",
+      "text": "Справді, воно видає такий звук, наче дзвоники.",
+      "suggested_uk": "Справді, воно так дзвенить, наче дзвоники."
+    },
+    {
+      "cue": 328,
+      "start": 3474.68,
+      "end": 3478.473,
+      "timestamp": "00:57:54,680 --> 00:57:58,473",
+      "severity": "medium",
+      "code": "REPEATED_WORD",
+      "source": "deterministic",
+      "message": "Repeated adjacent word: “навіть”.",
+      "text": "Я майже впевнений, що Супермен навіть навіть не знає про це."
+    },
+    {
+      "cue": 328,
+      "start": 3474.68,
+      "end": 3478.473,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar"
+      ],
+      "message": "Double 'навіть' (even even) is a typo.",
+      "source_text": "I'm pretty sure Superman does not even know about this.",
+      "text": "Я майже впевнений, що Супермен навіть навіть не знає про це.",
+      "suggested_uk": "Я майже впевнений, що Супермен навіть не знає про це."
+    },
+    {
+      "cue": 330,
+      "start": 3510.48,
+      "end": 3512.78,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation",
+        "unnatural wording"
+      ],
+      "message": "The source is Estonian (not English), and the Ukrainian translation is a literal/broken attempt at a phonetic transcription of the Estonian words. It should be translated as meaningful text if the context implies speech, or left as is if it's a specific language, but the current Ukrainian is gibberish.",
+      "source_text": "Ja puu istus toru aljo, vöib toru peal, pahimmesti.",
+      "text": "Ja пуу istus toru aljo, може лежати на трубі, найгірше.",
+      "suggested_uk": "І труба лежала не так, могла бути на трубі, найгірше."
+    },
+    {
+      "cue": 339,
+      "start": 3547.4,
+      "end": 3551.17,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "'Тупий пластик' is a literal translation of 'stupid plastic'. In Ukrainian, 'тупий' refers to sharpness or intelligence. For low-quality/cheap material, 'дурний' or 'нікчемний' is better, or simply 'дешевий'.",
+      "source_text": "Everything's made out of stupid plastic. Sketchy.",
+      "text": "Все роблять із тупого пластику. Сомнительно.",
+      "suggested_uk": "Все роблять із дурнячого пластику. Сумнівно."
+    },
+    {
+      "cue": 340,
+      "start": 3952.22,
+      "end": 3953.47,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "cross-cue agreement/continuation error"
+      ],
+      "message": "The translation 'Нам' (To us) breaks the sentence flow with the next cue 'треба припинити' (must stop). The English 'We gotta stop' translates to 'Нам треба припинити' or 'Ми маємо припинити'. However, the current split makes 'Нам' a fragment that doesn't lead naturally into the next cue if the speaker meant 'We must stop'.",
+      "source_text": "We",
+      "text": "Нам",
+      "suggested_uk": "Нам"
+    },
+    {
+      "cue": 343,
+      "start": 3978.5,
+      "end": 3983.94,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar"
+      ],
+      "message": "The sentence fragment 'доки не буде стіна з валунів' is grammatically incorrect. It should be 'доки не зустрінемо стіну' or 'поки не закінчиться стіна'. Also, it lacks a period/continuation sense with the next cue.",
+      "source_text": "Think we can keep digging here for a little bit, at least until the boulder wall",
+      "text": "Думаєш, ми зможемо копати тут ще трохи, принаймні доки не буде стіна з валунів",
+      "suggested_uk": "Думаєш, ми зможемо копати тут ще трохи, принаймні доки стіна з валунів"
+    },
+    {
+      "cue": 348,
+      "start": 3996.74,
+      "end": 3998.61,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar"
+      ],
+      "message": "The subject is 'piping' (труби - plural), so 'мають іти' is correct, but the flow with the next cue 'lower and lower' is better served by 'мають йти' or 'мають пролягати'.",
+      "source_text": "from this end needs to go",
+      "text": "з цього кінця мають іти",
+      "suggested_uk": "з цього кінця мають йти"
+    },
+    {
+      "cue": 351,
+      "start": 4005.82,
+      "end": 4007.07,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar"
+      ],
+      "message": "The noun 'стіна' is in the nominative case, but it should be in the accusative case ('стіни') to follow 'дійдемо до' (reach the wall).",
+      "source_text": "the log wall,",
+      "text": "стіна з колод,",
+      "suggested_uk": "стіни з колод,"
+    },
+    {
+      "cue": 355,
+      "start": 4016.5,
+      "end": 4019.85,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "While 'магічна дичина' is a literal translation of 'voodoo doodoo', it sounds slightly awkward in Ukrainian. 'Магічна єрундия' or 'магічне диво' (ironically) might be more natural, but 'магічна дичина' is acceptable for a colloquial tone. However, the phrase 'таку ж магічну дичину... дурниць' (355-356) is a bit clunky.",
+      "source_text": "think we need to do the same voodoo doodoo bunch",
+      "text": "думаю, нам треба зробити таку ж магічну дичину,",
+      "suggested_uk": "думаю, нам треба зробити таку ж магічну єрунду,"
+    },
+    {
+      "cue": 384,
+      "start": 4250.68,
+      "end": 4255.83,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "«Прохід повітря» is a noun phrase, but in this context, it sounds more natural to use a verb phrase like «повітря буде циркулювати» or «повітря проходитиме». However, to keep it concise and close to the source, «забезпечить циркуляцію повітря» or simply fixing the grammar of the current phrase is better.",
+      "source_text": "a log wall because it will allow airflow under the bottom log,",
+      "text": "стіна з колод, бо це дозволить прохід повітря під нижню колоду,",
+      "suggested_uk": "стіна з колод, бо це забезпечить циркуляцію повітря під нижньою колодою,"
+    },
+    {
+      "cue": 393,
+      "start": 4290.86,
+      "end": 4293.48,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar"
+      ],
+      "message": "Grammatical error in case agreement: 'частину столярна майстерня' should be 'частину столярної майстерні'.",
+      "source_text": "let's demolish part of the woodworking workshop.",
+      "text": "тож давайте знесемо частину столярна майстерня.",
+      "suggested_uk": "давайте знесемо частину столярної майстерні."
+    },
+    {
+      "cue": 397,
+      "start": 4305.56,
+      "end": 4307.284,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "broken Ukrainian grammar"
+      ],
+      "message": "The target cue is a noun phrase in the nominative case, but it follows 'Ми нарешті звільняємо' (We are finally emptying), which requires the accusative case to complete the sentence. 'Столярна майстерня' should be 'столярну майстерню'.",
+      "source_text": "the woodworking workshop.",
+      "text": "столярна майстерня.",
+      "suggested_uk": "столярну майстерню."
+    },
+    {
+      "cue": 399,
+      "start": 4318.96,
+      "end": 4324.684,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "unnatural wording"
+      ],
+      "message": "The word order 'майстерня проєкт розширення' is ungrammatical. It should be 'проєкт розширення майстерні'.",
+      "source_text": "But the sucky part is that the workshop expansion project is still kind of far off.",
+      "text": "Але найпаскудніше те, що майстерня проєкт розширення ще не скоро.",
+      "suggested_uk": "Але найпаскудніше те, що проєкт розширення майстерні ще не скоро."
+    },
+    {
+      "cue": 410,
+      "start": 4561.92,
+      "end": 4566.39,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "grammar",
+        "mistranslation"
+      ],
+      "message": "Grammatical disagreement: 'дрова' (firewood) is plural, but 'прибита' (nailed) is singular feminine. Also, 'дрова' is usually a collective noun; for a single piece, 'колода' or 'шматок дров' is better. Given the context of a single piece of wood, 'шматок дров' or 'колода' fits better.",
+      "source_text": "piece of firewood that has been nailed to the wall",
+      "text": "дрова, які прибита до стіни",
+      "suggested_uk": "шматок дров, який прибили до стіни"
+    },
+    {
+      "cue": 420,
+      "start": 4636.86,
+      "end": 4641.205,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "wrong technical term"
+      ],
+      "message": "The term 'відсмоктувач' is a literal and unnatural translation of 'sucker' (likely referring to a vacuum/suction device). In Ukrainian, 'вакуумний насос' or simply 'потужність всмоктування' would be more natural, but if it's a slang/informal term for a vacuum, 'пилосос' or 'відсмоктувач' (if referring to a specific tool) is used, but 'відсмоктувач' sounds like a machine for sucking liquids. A better term for a suction device is 'вакуумний пристрій' or 'насос'.",
+      "source_text": "didn't work anymore. I think my sucker was not powerful enough,",
+      "text": "перестала працювати. Думаю, мій відсмоктувач був недостатньо потужним,",
+      "suggested_uk": "перестала працювати. Думаю, потужності всмоктування було недостатньо,"
+    },
+    {
+      "cue": 423,
+      "start": 4654.84,
+      "end": 4659.26,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "unnatural wording"
+      ],
+      "message": "The phrase 'Мені не насправді не потрібно' contains a double negative/repetition error ('не насправді не') and is grammatically awkward. It should be 'Мені насправді не потрібно'.",
+      "source_text": "But I think that's about it. I don't need to really clear anything else.",
+      "text": "Але, гадаю, це все. Мені не насправді не потрібно нічого більше прояснювати.",
+      "suggested_uk": "Але, гадаю, це все. Мені насправді не потрібно нічого більше прояснювати."
+    },
+    {
+      "cue": 428,
+      "start": 4675.04,
+      "end": 4678.833,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "Tautology: 'також... теж' (also... as well) is redundant in Ukrainian. One should be removed.",
+      "source_text": "In the future I'm gonna remove all these wires as well.",
+      "text": "У майбутньому я також приберу і ці всі дроти теж.",
+      "suggested_uk": "У майбутньому я також приберу і ці всі дроти."
+    },
+    {
+      "cue": 433,
+      "start": 4702.38,
+      "end": 4703.63,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation"
+      ],
+      "message": "The term 'space board' in the context of a vehicle/machinery likely refers to a platform or a specific area, but 'на платформі' (on the platform) is a bit generic. However, the main issue is the flow with the next cue. 'Space board' is a specific term in some contexts, but here it seems to be a mistranslation or a very poor choice for the visual. If it refers to a platform, it's okay, but 'space board' is unusual.",
+      "source_text": "on the space board",
+      "text": "на платформі",
+      "suggested_uk": "на платформі"
+    },
+    {
+      "cue": 434,
+      "start": 4704.14,
+      "end": 4705.39,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar"
+      ],
+      "message": "The phrase 'на двох колесах' (on two wheels) is grammatically correct but the connection between 433 and 434 is broken. 'Sitting on the space board with two wheels' is translated as 'стоїть на платформі на двох колесах', which is redundant and awkward in Ukrainian.",
+      "source_text": "with two wheels.",
+      "text": "на двох колесах.",
+      "suggested_uk": "на двох колесах."
+    },
+    {
+      "cue": 440,
+      "start": 4725.42,
+      "end": 4728.7,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "mistranslation"
+      ],
+      "message": "The English 'what are those things that drug addicts feel withdrawal symptoms' is a bit garbled, but the Ukrainian 'відчувають нарко залежні під час ломки' is a bit clunky. Also, 'нарко залежні' should be written as one word 'наркозалежні'.",
+      "source_text": "are those things that drug addicts feel withdrawal",
+      "text": "відчувають нарко залежні під час ломки",
+      "suggested_uk": "що відчувають наркозалежні під час ломки"
+    },
+    {
+      "cue": 441,
+      "start": 4728.76,
+      "end": 4730.45,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar"
+      ],
+      "message": "The translation 'симптомів ломки або' is a fragment that doesn't flow well with the previous cue. The English is 'withdrawal symptoms', which is 'симптомів ломки'. The current translation splits it awkwardly.",
+      "source_text": "symptoms or",
+      "text": "симптомів ломки або",
+      "suggested_uk": "симптоми ломки або"
+    },
+    {
+      "cue": 444,
+      "start": 4738.98,
+      "end": 4740.497,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar"
+      ],
+      "message": "In Ukrainian, 'залежний від [name]' is grammatically incorrect for a machine name. It should be 'залежний від Кіровця' (genitive case) or 'фанат Кіровця'.",
+      "source_text": "I'm a Kirovets addict.",
+      "text": "Я залежний від Кіровець.",
+      "suggested_uk": "Я залежний від Кіровця."
+    },
+    {
+      "cue": 446,
+      "start": 4752.22,
+      "end": 4753.47,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "grammar"
+      ],
+      "message": "The noun 'Kirovets' (brand/name) should be in the genitive case or used with a prepositional construction that sounds natural. 'Залежних від Кіровець' is grammatically incorrect as 'Кіровець' is not declined here. It should be 'залежних від Кіровця' or 'Кіровець-залежних'.",
+      "source_text": "Kirovets addicts.",
+      "text": "залежних від Кіровець.",
+      "suggested_uk": "залежних від Кіровця."
+    },
+    {
+      "cue": 450,
+      "start": 4767.78,
+      "end": 4771.45,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "The phrase 'он там' is a bit colloquial/slangy (typical of 'over there'). While acceptable in some contexts, 'ось там' or 'там' is more standard for subtitles unless a very specific dialect is intended.",
+      "source_text": "I would just need to add something over there,",
+      "text": "мені просто потрібно буде додати щось он там,",
+      "suggested_uk": "мені просто потрібно буде додати щось ось там,"
+    },
+    {
+      "cue": 454,
+      "start": 4777.42,
+      "end": 4782.179,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation"
+      ],
+      "message": "The verb 'bring' in the context of construction/support usually means 'to place' or 'to set up' (встановити/поставити), not 'to transport' (привезти). 'Привезти' implies a delivery process, whereas the speaker is talking about the assembly/installation process.",
+      "source_text": "and then I would need to bring an extra support down on the concrete.",
+      "text": "і тоді мені доведеться привезти додаткову опору на бетон.",
+      "suggested_uk": "і тоді мені потрібно буде встановити додаткову опору на бетон."
+    },
+    {
+      "cue": 475,
+      "start": 4967.8,
+      "end": 4970.766,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation",
+        "unnatural wording"
+      ],
+      "message": "The word 'popular' is likely a transcription error for 'pillar' (pillar beam). Translating it as 'популярна' (popular) makes no sense in the context of construction.",
+      "source_text": "Man, that popular beam is folding sideways.",
+      "text": "Блін, та популярна балка згинається вбік.",
+      "suggested_uk": "Блін, та опорна балка згинається вбік."
+    },
+    {
+      "cue": 478,
+      "start": 5031.22,
+      "end": 5034.254,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "cross-cue agreement/continuation error"
+      ],
+      "message": "The translation of 'redesign it just slightly' is split incorrectly between cues 478 and 479. Cue 478 ends with 'трохи', and cue 479 contains 'переробити дизайн', which results in 'трохи переробити дизайн' (slightly redesign). While grammatically okay, the split is awkward. More importantly, the English 'redesign it just slightly' is better served by keeping the verb and its modifier together or ensuring the flow is natural.",
+      "source_text": "give me a moment. I need to redesign it just",
+      "text": "дайте мені хвилинку. Мені треба трохи",
+      "suggested_uk": "дайте мені хвилинку. Мені треба трохи"
+    },
+    {
+      "cue": 479,
+      "start": 5034.5,
+      "end": 5035.75,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "cross-cue agreement/continuation error"
+      ],
+      "message": "The split between 478 and 479 is awkward. 'трохи переробити дизайн' is a bit clunky. It is better to move 'трохи' to the next cue or adjust the split.",
+      "source_text": "slightly.",
+      "text": "переробити дизайн.",
+      "suggested_uk": "переробити дизайн."
+    },
+    {
+      "cue": 481,
+      "start": 5046.5,
+      "end": 5052.37,
+      "timestamp": "01:24:06,500 --> 01:24:12,370",
+      "severity": "medium",
+      "code": "REPEATED_WORD",
+      "source": "deterministic",
+      "message": "Repeated adjacent word: “коли”.",
+      "text": "Так, я трохи забув про це, коли коли робив усю цю підлогу,"
+    },
+    {
+      "cue": 481,
+      "start": 5046.5,
+      "end": 5052.37,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "Double 'коли' (коли коли) is a typo.",
+      "source_text": "Yeah, I kinda forgot that when I was making this whole sub floor thing,",
+      "text": "Так, я трохи забув про це, коли коли робив усю цю підлогу,",
+      "suggested_uk": "Так, я трохи забув про це, коли робив усю цю підлогу,"
+    },
+    {
+      "cue": 487,
+      "start": 5076.32,
+      "end": 5079.79,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation"
+      ],
+      "message": "'Brought' in this context (bringing a piece over an area) means 'brought/placed/moved', but 'привів' is used for people/animals. For objects, 'приніс' or 'поклав' is better. Also, 'деталь' is a bit too technical for a piece of wood; 'шматок' is more natural.",
+      "source_text": "cutout was made. So I brought another piece",
+      "text": "виріз. Тож я привів ще одну деталь",
+      "suggested_uk": "виріз. Тож я взяв ще один шматок"
+    },
+    {
+      "cue": 489,
+      "start": 5084.59,
+      "end": 5087.54,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "'Запасне' (backup) refers to a piece of wood here, but 'запасний варіант' or 'резерв' is more natural for a structural backup. However, 'запасне' is acceptable, but the phrasing 'залишитися як запасне' is slightly clunky.",
+      "source_text": "stay as backup at the moment, not important.",
+      "text": "залишитися як запасне на цей час, це не важливо.",
+      "suggested_uk": "залишити як резерв на цей час, це не важливо."
+    },
+    {
+      "cue": 495,
+      "start": 5099.6,
+      "end": 5106.28,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation",
+        "unnatural wording"
+      ],
+      "message": "The speaker is referring to a 'log' (a piece of wood/timber), but the translation uses 'колодо' (a non-existent word/incorrect declension) and the context shows the translator is confused between 'log' (wood) and 'log' (journal/record). In cue 504/506, the translator incorrectly translates 'log' as 'журнал' (journal).",
+      "source_text": "I was also thinking maybe a strap or something because while I'm checking that log up,",
+      "text": "я також думав, можливо, ремінь чи щось таке, бо поки я перевіряю те колодо,",
+      "suggested_uk": "я також думав, можливо, ремінь чи щось таке, бо поки я перевіряю те колоду,"
+    },
+    {
+      "cue": 504,
+      "start": 5136.28,
+      "end": 5137.53,
+      "severity": "high",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation"
+      ],
+      "message": "The speaker is referring to a 'log' (timber/wood), but the translation uses 'журнал' (journal/magazine). This is a mistranslation of the technical term in this context.",
+      "source_text": "The 1902",
+      "text": "журнал 1902",
+      "suggested_uk": "Це колода 1902"
+    },
+    {
+      "cue": 511,
+      "start": 5163.78,
+      "end": 5167.03,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "unnatural wording"
+      ],
+      "message": "'вітро захист' is grammatically incorrect and unnatural. It should be 'вітровідсікач' or 'вітровідбійник', but in the context of camera gear, 'вітровідсікач' or 'захист від вітру' is better. However, 'вітрозахист' is a single word, but 'вітро захист' with a space is a typo.",
+      "source_text": "Normally I use a wind barrier around the camera",
+      "text": "Зазвичай я використовую вітро захист навколо камери",
+      "suggested_uk": "Зазвичай я використовую вітрозахист навколо камери"
+    },
+    {
+      "cue": 514,
+      "start": 5174.28,
+      "end": 5177.73,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation",
+        "omitted/additional meaning"
+      ],
+      "message": "The translation adds 'автоматичне налаштування' which is not in the source 'Also the', and the source 'Also the' is split across cues. The translation of 'Also the' is missing or misplaced, causing a logic break with the next cue.",
+      "source_text": "before overheating with that barrier. Also the",
+      "text": "з цим бар'єром. Також автоматичне налаштування GoPro, яке прибирає",
+      "suggested_uk": "з цим бар'єром. Також"
+    },
+    {
+      "cue": 515,
+      "start": 5178.36,
+      "end": 5183.86,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation",
+        "omitted/additional meaning"
+      ],
+      "message": "The translation includes 'Воно взагалі не працює', which is a translation of the next cue (516). This causes duplication and breaks the flow.",
+      "source_text": "automatic GoPro setting which cancels out the wind noise. That's just absolute garbage.",
+      "text": "шум вітру. Це просто повне лайно. Воно взагалі не працює.",
+      "suggested_uk": "автоматичне налаштування GoPro, яке прибирає шум вітру. Це просто повне лайно."
+    },
+    {
+      "cue": 516,
+      "start": 5183.92,
+      "end": 5185.44,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation",
+        "omitted/additional meaning"
+      ],
+      "message": "The translation 'Тож нам доведеться з цим миритися. Але щодо' is a mistranslation of 'That doesn't work at all.' and includes part of the next context. It should strictly translate the source.",
+      "source_text": "That doesn't work at all.",
+      "text": "Тож нам доведеться з цим миритися. Але щодо",
+      "suggested_uk": "Це взагалі не працює."
+    },
+    {
+      "cue": 517,
+      "start": 5185.5,
+      "end": 5189.27,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation",
+        "unnatural wording"
+      ],
+      "message": "The translation 'ситуації з уступом' (ledge situation) is a literal translation of 'ledge', but in the context of construction/groundwork, 'ledge' refers to a shelf or a ledge of ground. However, the translation of 'So we just have to deal with it' is missing entirely, replaced by a fragment that doesn't match the source. The speaker says 'So we just have to deal with it. But about the ledge situation...'. The Ukrainian translation starts mid-sentence with 'ситуації з уступом', losing the first part of the sentence.",
+      "source_text": "So we just have to deal with it. But about",
+      "text": "ситуації з уступом,",
+      "suggested_uk": "Тож нам доведеться з цим миритися. Але щодо"
+    },
+    {
+      "cue": 518,
+      "start": 5189.74,
+      "end": 5191.119,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "unnatural wording"
+      ],
+      "message": "The translation 'я вирішив, що скасую' (I decided that I will cancel) is a future tense, but it's disconnected from the previous cue. The flow is broken because cue 517 and 518 together should translate 'But about the ledge situation, I figured I'm gonna cancel...'. The current Ukrainian structure is fragmented and awkward.",
+      "source_text": "the ledge situation,",
+      "text": "я вирішив, що скасую",
+      "suggested_uk": "ситуації з уступом,"
+    },
+    {
+      "cue": 519,
+      "start": 5191.78,
+      "end": 5195.228,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "The repetition of 'ідею з уступом' is redundant and makes the sentence structure clunky. It should be a single coherent thought across cues.",
+      "source_text": "I figured I'm gonna cancel the ledge idea perhaps.",
+      "text": "ідею з уступом. ідею з уступом, мабуть.",
+      "suggested_uk": "ідею з уступом, мабуть."
+    },
+    {
+      "cue": 521,
+      "start": 5202.44,
+      "end": 5209.58,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation"
+      ],
+      "message": "The translation 'розіб'ю ділянку' (will demolish the plot/area) is used for 'demolish my grandpa's little patch'. While 'patch' can be 'ділянка', 'розіб'ю' is more commonly used for 'breaking/smashing' something small, whereas 'зруйную' or 'розберу' is better for a structure or a specific area of land. More importantly, the translation of 'little patch' as 'ділянку' is okay, but the flow is broken.",
+      "source_text": "and once I finish most of the work then I figure I'm gonna demolish my grandpa's",
+      "text": "і коли закінчу більшу частину роботи, то думаю, що розіб'ю ділянку",
+      "suggested_uk": "і коли закінчу більшу частину роботи, то думаю, що розберу ту маленьку ділянку"
+    },
+    {
+      "cue": 528,
+      "start": 5242.28,
+      "end": 5246.26,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "mistranslation"
+      ],
+      "message": "The translation 'шляху, то мені не довелося б робити тут жодної' is grammatically incomplete and the word 'шляху' (route) is used here, but the sentence structure 'if we do end up going with that route' is poorly handled. The phrase 'не довелося б' is a bit clunky here; 'не довелося б' is correct for 'wouldn't need to', but the connection to the next cue is broken.",
+      "source_text": "but if we do end up going with that route then I wouldn't need to make",
+      "text": "шляху, то мені не довелося б робити тут жодної",
+      "suggested_uk": "шляху, то мені не довелося б робити жодної"
+    },
+    {
+      "cue": 529,
+      "start": 5246.32,
+      "end": 5249.2,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "grammar",
+        "unnatural wording"
+      ],
+      "message": "The phrase 'Я б не довелось' is grammatically incorrect. It should be 'Мені б не довелося'. Also, 'свердлити бетон' (to drill concrete) is a literal translation; in this context of construction/casting, 'заливати бетон' (to pour concrete) or 'свердлити' (if referring to holes) is used, but the speaker says 'bore' which in construction context often refers to drilling holes, however, the grammar error is the priority.",
+      "source_text": "any formwork here. I wouldn't need to bore any concrete",
+      "text": "будь-яка опалубка тут. Я б не довелось свердлити бетон",
+      "suggested_uk": "опалубки тут. Мені б не довелося заливати бетон"
+    },
+    {
+      "cue": 532,
+      "start": 5256.04,
+      "end": 5259.626,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "grammar"
+      ],
+      "message": "Double 'я' (я вже раніше я працював) is a typo/grammar error.",
+      "source_text": "it, I guess. I mean, I've done some rock work before",
+      "text": "її, мабуть. Тобто, я вже раніше я працював із каменем",
+      "suggested_uk": "її, мабуть. Тобто, я вже раніше працював із каменем"
+    },
+    {
+      "cue": 537,
+      "start": 5277.36,
+      "end": 5279.5,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "grammar"
+      ],
+      "message": "Double 'б' (б виглядало б) is a grammatical error.",
+      "source_text": "I think even this would look pretty cool outside,",
+      "text": "Гадаю, навіть це б виглядало б досить круто на вулиці,",
+      "suggested_uk": "Гадаю, навіть це виглядало б досить круто на вулиці,"
+    },
+    {
+      "cue": 549,
+      "start": 5312.22,
+      "end": 5317.11,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "grammar"
+      ],
+      "message": "Tense error: 'Мені знадобилося б' (would have needed) is used instead of 'Мені б знадобилося' (would need) for a future/conditional possibility.",
+      "source_text": "I would need stuff like this, something you can hold in your hand.",
+      "text": "Мені знадобилося б щось на кшталт цього, щось, що можна тримати в руці.",
+      "suggested_uk": "Мені б знадобилося щось на кшталт цього, щось, що можна тримати в руці."
+    },
+    {
+      "cue": 550,
+      "start": 5317.26,
+      "end": 5319.35,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "grammar",
+        "broken Ukrainian grammar"
+      ],
+      "message": "The translation 'Мені б довелося їх' (I would have to them) is incomplete and doesn't flow into the next cue correctly. The source 'I would need to sort them out' is better rendered by keeping the verb 'відсортувати' connected to the subject.",
+      "source_text": "I would need to sort",
+      "text": "Мені б довелося їх",
+      "suggested_uk": "Мені б треба було їх"
+    },
+    {
+      "cue": 560,
+      "start": 5376.06,
+      "end": 5378.27,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar"
+      ],
+      "message": "Gender disagreement: 'майданчик' is masculine, so the demonstrative pronoun 'цю' (feminine) is incorrect. It should be 'цей'.",
+      "source_text": "this pad a bit further out. So",
+      "text": "цю майданчик трохи далі. Тож",
+      "suggested_uk": "цей майданчик трохи далі. Тож"
+    },
+    {
+      "cue": 568,
+      "start": 5405.92,
+      "end": 5408.7,
+      "severity": "high",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation"
+      ],
+      "message": "The translation 'мого віруючого' (my believer) is a nonsensical mistranslation of 'my fear believer' (likely a transcription error in the source or a misinterpretation of a specific term/name). Given the context of picking up a figure/item, it's likely a misheard phrase. However, 'віруючого' makes no sense here.",
+      "source_text": "While I was picking up Superman, my fear believer.",
+      "text": "Поки я забирав Супермена, мого віруючого.",
+      "suggested_uk": "Поки я забирав Супермена, мій страх..."
+    },
+    {
+      "cue": 573,
+      "start": 5421.68,
+      "end": 5422.93,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "additional meaning"
+      ],
+      "message": "The word 'одночасно' (simultaneously) is added to the translation. While it fits the context, it is not in the source text.",
+      "source_text": "multiple goals.",
+      "text": "кількох цілей одночасно.",
+      "suggested_uk": "кількох цілей."
+    },
+    {
+      "cue": 577,
+      "start": 5448.9,
+      "end": 5453.39,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "Repetition of 'у нас' (we got/we have) makes the sentence clunky. The English 'Lifting it, I mean' is better rendered as 'Тобто, піднімати її'",
+      "source_text": "Lifting it, I mean, because we got a giant crack over here and",
+      "text": "Тобто піднімати її, бо у нас тут у нас величезна тріщина, і",
+      "suggested_uk": "Тобто, піднімати її, бо тут у нас величезна тріщина, і"
+    },
+    {
+      "cue": 579,
+      "start": 5458.66,
+      "end": 5462.46,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar"
+      ],
+      "message": "Grammatical error: 'стіна' (nominative) used instead of 'стіни' (genitive) after 'посунути'.",
+      "source_text": "Pretty decent crack. If I try to move the log wall, this guy might just fall",
+      "text": "Досить солідна тріщина. Якщо я спробую посунути стіна з колод, цей хлопець може впасти",
+      "suggested_uk": "Досить солідна тріщина. Якщо я спробую посунути стіну з колод, цей хлопець може впасти"
+    },
+    {
+      "cue": 581,
+      "start": 5466.14,
+      "end": 5468.278,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar"
+      ],
+      "message": "Tense error: 'підперли б' (past/conditional) is used instead of 'підперти' (infinitive) for 'let's just brace it'.",
+      "source_text": "No, I think let's just brace it",
+      "text": "Ні, гадаю, давайте просто підперли б",
+      "suggested_uk": "Ні, гадаю, давайте просто підпремо"
+    },
+    {
+      "cue": 593,
+      "start": 5540.0,
+      "end": 5542.63,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation",
+        "broken Ukrainian grammar"
+      ],
+      "message": "The translation 'не просто нахилялася' (was not just leaning) contradicts the source 'it was not leaning' (it wasn't leaning at all). The context implies the wall was not just leaning, but something more extreme, but the English says 'it was not leaning. It was totally leaning' which is a common spoken error/repetition. However, the Ukrainian translation 'не просто нахилялася' adds a meaning not present in the source 'it was not leaning'.",
+      "source_text": "that. Plus this wall, it was not",
+      "text": "не просто нахилялася. Вона була зовсім перекошена.",
+      "suggested_uk": "не нахилялася. Вона була зовсім перекошена."
+    },
+    {
+      "cue": 600,
+      "start": 5570.18,
+      "end": 5575.3,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar"
+      ],
+      "message": "The phrase 'цієї купи фотографій' is grammatically awkward in this context. 'З цієї купи' or 'з цих фотографій' would be more natural. 'Цієї купи' sounds like a direct translation of 'those bunch'.",
+      "source_text": "those bunch of pictures, and I'm gonna try to remember to put that video link",
+      "text": "цієї купи фотографій, і я постараюся не забути додати",
+      "suggested_uk": "цих фотографій, і я постараюся не забути додати"
+    },
+    {
+      "cue": 615,
+      "start": 5635.86,
+      "end": 5641.71,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "'Зробили багато роботи' is a literal translation of 'had a lot of work done'. In Ukrainian, it's more natural to say 'у будинку багато робили' or 'був проведений великий ремонт'.",
+      "source_text": "The main house has got a lot of work done on it over the years,",
+      "text": "У головному будинку за ці роки зробили багато роботи,",
+      "suggested_uk": "У головному будинку за ці роки багато що робили,"
+    },
+    {
+      "cue": 625,
+      "start": 5668.7,
+      "end": 5674.42,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "The word 'підперти' (to prop up/support) is used, but in the context of construction/bracing an area, 'зміцнити' or 'закріпити' is more natural for 'brace'.",
+      "source_text": "useless. So let's brace this area somehow as well and then we can start actually",
+      "text": "марно. Тож давайте якось підперти і цю ділянку теж, а потім зможемо почати",
+      "suggested_uk": "марно. Тож давайте якось зміцнимо і цю ділянку теж, а потім зможемо почати"
+    },
+    {
+      "cue": 633,
+      "start": 5752.5,
+      "end": 5753.75,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation"
+      ],
+      "message": "In the context of nails (from cue 631/632), 'Fire them up' is a slang/idiomatic way to say 'shoot them' (using a nail gun). 'Запускай їх' sounds like starting an engine or a program. 'Стріляй ними' is more appropriate for a nail gun.",
+      "source_text": "Fire them up.",
+      "text": "Запускай їх.",
+      "suggested_uk": "Стріляй ними."
+    },
+    {
+      "cue": 638,
+      "start": 5832.36,
+      "end": 5833.93,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "unnatural wording"
+      ],
+      "message": "The use of the gerund 'шумучи' is unnatural in contemporary Ukrainian. It should be a participle or a verbal phrase that flows better with the previous cue.",
+      "source_text": "making a lot of noise.",
+      "text": "сильно шумучи.",
+      "suggested_uk": "і сильно шумить."
+    },
+    {
+      "cue": 646,
+      "start": 5945.16,
+      "end": 5948.332,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation"
+      ],
+      "message": "The source says 'entire joint' (з'єднання/вузол), but the translation says 'весь будинок' (entire house). While contextually similar, it's a loss of precision.",
+      "source_text": "Feels like the entire joint is gonna collapse.",
+      "text": "Таке відчуття, ніби весь будинок зараз завалиться.",
+      "suggested_uk": "Таке відчуття, ніби все з'єднання зараз завалиться."
+    },
+    {
+      "cue": 652,
+      "start": 6066.98,
+      "end": 6068.23,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "cross-cue agreement/continuation error"
+      ],
+      "message": "The translation 'Здається, тепер все чисто' (652+653) is a bit literal and doesn't capture the context of 'it's clear' (meaning visibility or space is clear). However, the main issue is the split: 'Здається, тепер' (652) is an incomplete thought that feels awkward when paired with 'все чисто' (653).",
+      "source_text": "I think it's",
+      "text": "Здається, тепер",
+      "suggested_uk": "Здається, тепер"
+    },
+    {
+      "cue": 653,
+      "start": 6070.5,
+      "end": 6071.81,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "In the context of clearing space/dirt, 'все чисто' is okay, but 'тепер видно' or 'тепер прохід вільний' might be more natural depending on the visual. Given the brevity, 'все чисто' is acceptable but slightly robotic.",
+      "source_text": "clear now.",
+      "text": "все чисто.",
+      "suggested_uk": "все чисто."
+    },
+    {
+      "cue": 656,
+      "start": 6089.6,
+      "end": 6093.19,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar"
+      ],
+      "message": "The Ukrainian sentence 'Після того, як ми зробили той дивний ремонт і затягнули той болт' is a fragment that doesn't connect logically to the previous or following context in a way that makes sense as a complete thought. It sounds like a subordinate clause without a main clause.",
+      "source_text": "After we did that weird fix, tighten that bolt.",
+      "text": "Після того, як ми зробили той дивний ремонт і затягнули той болт.",
+      "suggested_uk": "Після того, як ми зробили той дивний ремонт і затягнули той болт."
+    },
+    {
+      "cue": 659,
+      "start": 6103.12,
+      "end": 6104.37,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "'вища ступень фізики' is a literal translation of 'next level physics'. In Ukrainian, 'фізика нового рівня' or 'фізика за межами розуміння' would be more natural for this slang expression.",
+      "source_text": "level physics.",
+      "text": "ступень фізики.",
+      "suggested_uk": "фізика нового рівня."
+    },
+    {
+      "cue": 674,
+      "start": 6337.1,
+      "end": 6340.962,
+      "timestamp": "01:45:37,100 --> 01:45:40,962",
+      "severity": "medium",
+      "code": "DUPLICATE_CONJUNCTION",
+      "source": "deterministic",
+      "message": "Possible duplicated conjunction/clause restart around “що … що”.",
+      "text": "Хоча я поки не зовсім розумію, що саме що саме зараз протікає, не знаю."
+    },
+    {
+      "cue": 674,
+      "start": 6337.1,
+      "end": 6340.962,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording",
+        "grammar"
+      ],
+      "message": "Repetition of 'що саме' (що саме що саме) makes the sentence look like a translation error or a typo.",
+      "source_text": "I'm not really sure what's leaking at the moment though.",
+      "text": "Хоча я поки не зовсім розумію, що саме що саме зараз протікає, не знаю.",
+      "suggested_uk": "Хоча я поки не зовсім розумію, що саме зараз протікає."
+    },
+    {
+      "cue": 682,
+      "start": 6552.44,
+      "end": 6553.75,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "cross-cue agreement/continuation error"
+      ],
+      "message": "The phrase 'горизонтальної частини' (genitive) does not connect grammatically with the next cue 'утеплення' (nominative/genitive) to form a coherent thought. It should be 'горизонтальна частина' to match the structure of the sentence across cues.",
+      "source_text": "horizontal piece of",
+      "text": "горизонтальної частини",
+      "suggested_uk": "горизонтальна частина"
+    },
+    {
+      "cue": 683,
+      "start": 6554.34,
+      "end": 6557.69,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "cross-cue agreement/continuation error"
+      ],
+      "message": "Due to the error in the previous cue, the gender agreement is broken. 'Вона' (she) refers to 'частина', but the sentence structure is broken. If 682 is fixed to 'горизонтальна частина', 683 must follow.",
+      "source_text": "insulation. It's supposed to be somewhere here.",
+      "text": "утеплення. Вона має бути десь тут.",
+      "suggested_uk": "утеплення. Вона має бути десь тут."
+    },
+    {
+      "cue": 687,
+      "start": 6570.88,
+      "end": 6573.94,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "unnatural wording"
+      ],
+      "message": "The phrase 'на з цього боку' contains a redundant preposition 'на'. It should be 'з цього боку'.",
+      "source_text": "piece of insulation on this side because this",
+      "text": "частину утеплення на з цього боку, бо цей",
+      "suggested_uk": "частину утеплення з цього боку, бо цей"
+    },
+    {
+      "cue": 690,
+      "start": 6581.66,
+      "end": 6585.06,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "wrong technical term",
+        "unnatural wording"
+      ],
+      "message": "'Ізоляція' is used for electrical or sound insulation; for thermal insulation (insulation material), 'утеплення' is the correct technical term in Ukrainian.",
+      "source_text": "such supreme insulation for that part.",
+      "text": "такої надзвичайної ізоляції для тієї частини.",
+      "suggested_uk": "такого надзвичайного утеплення для тієї частини."
+    },
+    {
+      "cue": 698,
+      "start": 6653.88,
+      "end": 6655.328,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "The phrase 'Все так добре' is a literal translation of 'Everything's so good' which sounds unnatural in Ukrainian when describing a situation or progress. 'Все так чудово' or 'Все йде так добре' would be more natural, but given the context of construction/work, 'Все супер' or 'Все чудово' is better.",
+      "source_text": "Everything's so good.",
+      "text": "Все так добре.",
+      "suggested_uk": "Все чудово."
+    },
+    {
+      "cue": 708,
+      "start": 6681.12,
+      "end": 6682.37,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar"
+      ],
+      "message": "The cue 'і' (and) is isolated and breaks the flow of the sentence 'not gonna install any insulation... at all and just make...'. While it follows the source, it creates a very awkward pause. However, the main issue is that the previous cue 707 already contains 'з цього боку', making the sentence structure fragmented. The 'and' should ideally be part of the next action.",
+      "source_text": "at all and",
+      "text": "і",
+      "suggested_uk": "зовсім, і"
+    },
+    {
+      "cue": 721,
+      "start": 6717.62,
+      "end": 6718.99,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation"
+      ],
+      "message": "The speaker says 'a little turn', referring to a bend or a deviation in the line, not a 'выступ' (protrusion/bump). In the context of a door frame/line, 'вигин' or 'поворот' is more appropriate, but 'виступ' implies something sticking out physically.",
+      "source_text": "a little turn",
+      "text": "невеликий виступ",
+      "suggested_uk": "невеликий вигин"
+    },
+    {
+      "cue": 722,
+      "start": 6719.46,
+      "end": 6723.046,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "mistranslation"
+      ],
+      "message": "The source 'It's not gonna be straight' refers to the door/line (singular/impersonal), but the Ukrainian 'Вони не будуть рівними' (They won't be straight) uses a plural pronoun without a clear plural antecedent. It should refer to the line or the result.",
+      "source_text": "here. It's not gonna be straight. It's gonna be like",
+      "text": "тут. Вони не будуть рівними. Буде ось так.",
+      "suggested_uk": "тут. Вони не будуть рівними. Буде ось так."
+    },
+    {
+      "cue": 732,
+      "start": 6750.12,
+      "end": 6751.66,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation"
+      ],
+      "message": "The speaker says 'and I think it's not even necessary', but the translation adds 'чесно кажучи' (honestly), which is actually in the next cue (733). This creates a mismatch in timing/meaning between cues.",
+      "source_text": "and I think it's not even necessary,",
+      "text": "і, чесно кажучи, це навіть не обов'язково.",
+      "suggested_uk": "і, гадаю, це навіть не обов'язково,"
+    },
+    {
+      "cue": 741,
+      "start": 6778.36,
+      "end": 6782.89,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation",
+        "unnatural wording"
+      ],
+      "message": "The translation 'піна для утеплення лінії фундаменту' (foam for insulating the foundation line) is a mistranslation of 'blue foam thing which is meant for foundation insulation'. The foam is for the foundation, not for a 'line'.",
+      "source_text": "money. And this blue foam thing which is meant for foundation",
+      "text": "грошей. А ця синя піна для утеплення",
+      "suggested_uk": "грошей. А ця синя піна, призначена для"
+    },
+    {
+      "cue": 742,
+      "start": 6783.64,
+      "end": 6785.54,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation",
+        "broken Ukrainian grammar"
+      ],
+      "message": "The term 'лінії фундаменту' (foundation line) is incorrect here. The speaker refers to 'foundation insulation'. The current translation breaks the meaning of the sentence.",
+      "source_text": "insulation, this is actually pretty expensive",
+      "text": "лінії фундаменту — це насправді досить дорогі",
+      "suggested_uk": "утеплення фундаменту, — це насправді досить дорогі"
+    },
+    {
+      "cue": 752,
+      "start": 6833.92,
+      "end": 6835.17,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "'Завалися' is usually used for 'fall down' or 'collapse'. For 'shut up' in a casual/slang context, 'заткнися' or 'завали' is more appropriate.",
+      "source_text": "Dude, shut up.",
+      "text": "Чувак, завалися.",
+      "suggested_uk": "Чувак, заткнися."
+    },
+    {
+      "cue": 756,
+      "start": 6844.64,
+      "end": 6846.57,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation",
+        "broken Ukrainian grammar"
+      ],
+      "message": "The source says 'The foundation will be from', referring to the foundation itself, not the 'foundation line'. The Ukrainian translation 'Лінія фундаменту буде від' is redundant and grammatically awkward when continuing to the next cue.",
+      "source_text": "The foundation will be from",
+      "text": "Лінія фундаменту буде від",
+      "suggested_uk": "Фундамент буде від"
+    },
+    {
+      "cue": 758,
+      "start": 6850.36,
+      "end": 6853.27,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "'Межова стіна' is a literal translation of 'border wall'. In the context of a house/workshop, it refers to a boundary wall or a wall marking a boundary. 'Прикордонна стіна' or simply 'межа' would be better, but 'межова стіна' sounds like a translation error.",
+      "source_text": "it will not continue from the border wall.",
+      "text": "вона не буде продовжуватися від межової стіни.",
+      "suggested_uk": "вона не буде продовжуватися від стіни межі."
+    },
+    {
+      "cue": 765,
+      "start": 6880.04,
+      "end": 6882.17,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "'Половина... обвалилася' is grammatically okay, but 'половина стіни просіла/здалася' (gave in) is better. However, 'обвалилася' is acceptable for 'gave in' in this context. The main issue is the flow between 765 and 766.",
+      "source_text": "roof making noises, but half",
+      "text": "дах так шумить, але половина",
+      "suggested_uk": "дах так шумить, але половина"
+    },
+    {
+      "cue": 768,
+      "start": 6888.82,
+      "end": 6891.48,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "'Якість збудови' is a bit clunky. 'Якість будівництва' or 'якість цієї стіни' is more natural.",
+      "source_text": "Well, to be honest, you can see the build quality of this wall.",
+      "text": "Ну, чесно кажучи, тут і так видно якість збудови цієї стіни.",
+      "suggested_uk": "Ну, чесно кажучи, тут і так видно якість цієї стіни."
+    },
+    {
+      "cue": 772,
+      "start": 6899.26,
+      "end": 6905.44,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "The word 'сміття' (garbage/trash) is used for objects, but in this context, 'непотріб' or 'мотлох' is more natural for a structure/wall. However, 'сміття' sounds like literal household trash. More importantly, 'перебудувати' (rebuild) is okay, but 'відбудувати' or 'відновити' is better for a structure.",
+      "source_text": "It's garbage. We just need to rebuild a lot more of it.",
+      "text": "Це сміття. Нам просто треба перебудувати значну його частину.",
+      "suggested_uk": "Це повний непотріб. Нам просто треба відновити значну його частину."
+    },
+    {
+      "cue": 774,
+      "start": 6908.34,
+      "end": 6912.45,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar"
+      ],
+      "message": "Gender disagreement: 'лінію' (feminine) requires 'на дурну', not 'на дурний'.",
+      "source_text": "fell on the stupid power line, so I'm not really sure what that guy's doing at",
+      "text": "впали на дурний лінію електропередач, тож я не зовсім розумію, що той хлопець робить",
+      "suggested_uk": "впали на дурну лінію електропередач, тож я не зовсім розумію, що той хлопець робить"
+    },
+    {
+      "cue": 777,
+      "start": 6916.36,
+      "end": 6922.153,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation",
+        "broken Ukrainian grammar"
+      ],
+      "message": "The translation 'як там його трималося на дроті' is grammatically broken and loses the meaning of 'whatever you wanna call thing'. It should be 'як би ти це не назвав'.",
+      "source_text": "protector or conduct or whatever you wanna call thing that around the wire. So maybe",
+      "text": "захисний шар або провідник, чи як там його трималося на дроті. Тож, можливо,",
+      "suggested_uk": "захисний шар або провідник, чи як там його назвати, що навколо дроту. Тож, можливо,"
+    },
+    {
+      "cue": 780,
+      "start": 6928.18,
+      "end": 6932.18,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "The translation of 'make that base' as 'зробити ту основу' is a bit literal; 'зробити під основу' or 'підготувати основу' would be more natural in construction context, but 'зробити ту основу' is acceptable. The main issue is the flow with the previous cue.",
+      "source_text": "bit. I'm not really sure. I think I need to make that base",
+      "text": "змінює плани. Я не впевнений. Я думаю, мені треба зробити ту основу",
+      "suggested_uk": "змінює плани. Я не впевнений. Думаю, мені треба зробити ще й ту основу"
+    },
+    {
+      "cue": 784,
+      "start": 6940.6,
+      "end": 6943.841,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "'дію до цього' is a literal and unnatural translation of 'get that far'. In this context, it should mean 'reach that stage' or 'get to that point'.",
+      "source_text": "building the wall up again once I get that far.",
+      "text": "будувати стіну вгору знову, коли дію до цього.",
+      "suggested_uk": "будувати стіну знову, коли діюся до цього моменту."
+    },
+    {
+      "cue": 789,
+      "start": 6955.88,
+      "end": 6959.397,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "unnatural wording"
+      ],
+      "message": "The phrase 'прибрати вибрати' contains two verbs together without a conjunction or proper structure, making it ungrammatical. It should be 'вибрати' or 'витягти'.",
+      "source_text": "indeed. I need to pick these rocks out of the hole.",
+      "text": "справді. Мені треба прибрати вибрати ці камінці з ями.",
+      "suggested_uk": "справді. Мені треба витягти ці камінці з ями."
+    },
+    {
+      "cue": 791,
+      "start": 6963.38,
+      "end": 6967.46,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "The construction 'переконатися, що тоді, можливо, вся стіна обвалиться' is clunky and sounds like a direct translation. It's better to say 'врахувати, що...'",
+      "source_text": "I think I should make sure that then maybe the entire wall will collapse and then",
+      "text": "думаю, мені варто переконатися, що тоді, можливо, вся стіна обвалиться, і тоді",
+      "suggested_uk": "думаю, мені варто врахувати, що тоді, можливо, вся стіна обвалиться, і тоді"
+    },
+    {
+      "cue": 799,
+      "start": 7204.68,
+      "end": 7209.28,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "'Відхованка' is a very rare/archaic term for an outhouse. 'Вуличний туалет' or 'охованка' (if referring to a small shed) is better, but 'вуличний туалет' is the standard for outhouse.",
+      "source_text": "myself in the outhouse, this will be part of the workshop in the future, and I",
+      "text": "у відхованці, це стане частиною майстерні в майбутньому, і я",
+      "suggested_uk": "у вуличній туалетній кабінці, це стане частиною майстерні в майбутньому, і я"
+    },
+    {
+      "cue": 800,
+      "start": 7209.28,
+      "end": 7213.142,
+      "timestamp": "02:00:09,280 --> 02:00:13,142",
+      "severity": "medium",
+      "code": "DUPLICATE_CONJUNCTION",
+      "source": "deterministic",
+      "message": "Possible duplicated conjunction/clause restart around “що … що”.",
+      "text": "завжди думав, що, можливо, що мати воду"
+    },
+    {
+      "cue": 800,
+      "start": 7209.28,
+      "end": 7213.142,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar"
+      ],
+      "message": "Double 'що' (що, можливо, що) is a grammatical error in Ukrainian.",
+      "source_text": "always figured that maybe it's a good idea to have water",
+      "text": "завжди думав, що, можливо, що мати воду",
+      "suggested_uk": "завжди думав, що, можливо, варто мати воду"
+    },
+    {
+      "cue": 804,
+      "start": 7222.96,
+      "end": 7226.01,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation"
+      ],
+      "message": "The translation 'руки чи щось таке' includes 'whatnot' which was in the source for the next cue, but the current cue 'my hands or' is truncated. The translation of 'or' is missing/merged incorrectly.",
+      "source_text": "my hands or",
+      "text": "руки чи щось таке.",
+      "suggested_uk": "руки або"
+    },
+    {
+      "cue": 805,
+      "start": 7226.44,
+      "end": 7230.57,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "The translation of 'whatnot' as 'Навіть не знаю' is a bit of a leap. While it captures the sentiment, 'що там' or 'і таке інше' would be closer to the source. However, the main issue is the flow with the next cue.",
+      "source_text": "whatnot. I'm not really sure if I need one because so far I",
+      "text": "Навіть не знаю, чи вона мені потрібна, бо поки що у мене не було",
+      "suggested_uk": "і таке інше. Навіть не знаю, чи вона мені потрібна, бо поки що у мене не було"
+    },
+    {
+      "cue": 806,
+      "start": 7230.98,
+      "end": 7232.61,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "cross-cue agreement/continuation error"
+      ],
+      "message": "The translation of 806 and 807 is redundant and creates a broken sentence structure. 806 ends with a comma and repeats the meaning of 807. The source 'haven't really had a specific need' is split awkwardly.",
+      "source_text": "haven't really had a",
+      "text": "особливої потреби в воді в майстерні,",
+      "suggested_uk": "особливої потреби в воді в майстерні"
+    },
+    {
+      "cue": 807,
+      "start": 7233.14,
+      "end": 7236.33,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "cross-cue agreement/continuation error"
+      ],
+      "message": "Due to the error in 806, 807 repeats the same information and breaks the sentence flow. It should be merged or adjusted to follow 806 naturally.",
+      "source_text": "specific need for water inside the workshop,",
+      "text": "особливої потреби в воді в майстерні не було,",
+      "suggested_uk": "не було,"
+    },
+    {
+      "cue": 819,
+      "start": 7272.96,
+      "end": 7274.753,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar"
+      ],
+      "message": "Grammatical error: 'крізь' (through) requires the accusative case ('бетонну підлогу'), but 'бетонна підлога' is in the nominative.",
+      "source_text": "through the concrete floor",
+      "text": "крізь бетонна підлога",
+      "suggested_uk": "крізь бетонну підлогу"
+    },
+    {
+      "cue": 822,
+      "start": 7281.54,
+      "end": 7285.5,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation",
+        "broken Ukrainian grammar"
+      ],
+      "message": "The translation 'вирішить моє питання з водою' (solve my water question) is split awkwardly. The source 'solve my water question' is split between 821 and 822. The current 822 'з водою' is a fragment that doesn't flow naturally with the previous cue's end.",
+      "source_text": "question. But drainage is a completely different story because drainage",
+      "text": "з водою. Але дренаж — це зовсім інша справа, бо дренаж",
+      "suggested_uk": "з водою. Але дренаж — це зовсім інша справа, бо дренаж"
+    },
+    {
+      "cue": 827,
+      "start": 7302.38,
+      "end": 7303.759,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar"
+      ],
+      "message": "Grammatical error: 'додати' (to add) requires the accusative case ('просту дренажну трубу'), but 'проста дренажна труба' is in the nominative.",
+      "source_text": "simple drainage pipe",
+      "text": "проста дренажна труба",
+      "suggested_uk": "просту дренажну трубу"
+    },
+    {
+      "cue": 839,
+      "start": 7336.94,
+      "end": 7339.92,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "'Масляних рук' is a literal translation of 'oily hands'. In Ukrainian, when referring to hands covered in oil/grease, 'замаслених' or 'в маслі' is more natural.",
+      "source_text": "dirty hands, not oily hands, but dirty hands.",
+      "text": "брудних рук, не масляних, а саме брудних рук.",
+      "suggested_uk": "брудних рук, не замаслених, а саме брудних рук."
+    },
+    {
+      "cue": 842,
+      "start": 7348.96,
+      "end": 7352.34,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "'І на цей час' is a literal translation of 'as of right now'. In Ukrainian, 'наразі' or 'зараз' is more natural.",
+      "source_text": "And as of right now, other than those two reasons, I don't think I really need",
+      "text": "І на цей час, окрім цих двох причин, не думаю, що мені справді",
+      "suggested_uk": "І наразі, окрім цих двох причин, не думаю, що мені справді"
+    },
+    {
+      "cue": 849,
+      "start": 7375.68,
+      "end": 7378.53,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar"
+      ],
+      "message": "Grammatical case error. The pipe is connected to the system (connect to what? -> dative/accusative). 'під'єднати її до [системи]'. The current version 'до система' is incorrect.",
+      "source_text": "the rainwater system.",
+      "text": "система відведення дощової води.",
+      "suggested_uk": "системи відведення дощової води."
+    },
+    {
+      "cue": 865,
+      "start": 7456.52,
+      "end": 7458.87,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation",
+        "unnatural wording"
+      ],
+      "message": "The source 'ding' is likely a typo for 'thing' or refers to a specific object/dent, but 'діра' (hole) is a mistranslation of 'ding' (a small dent/dent). However, looking at the context of a wall/structure, 'ding' is likely 'thing'. Even if it means a dent, 'діра' is too large. Given the context of the wall falling, it's likely 'thing'.",
+      "source_text": "The ding wants to fall this way,",
+      "text": "Ця діра хоче завалитися сюди,",
+      "suggested_uk": "Ця штука хоче завалитися сюди,"
+    },
+    {
+      "cue": 871,
+      "start": 7496.96,
+      "end": 7500.66,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "The term 'режим молотка' is a literal translation of 'hammer function'. In the context of a drill/saw, 'ударний режим' is the correct technical term.",
+      "source_text": "I remember you guys told me I'm not supposed to use hammer function with that hole",
+      "text": "Пам'ятаю, ви казали, що мені не варто використовувати режим молотка з цією",
+      "suggested_uk": "Пам'ятаю, ви казали, що мені не варто використовувати ударний режим з цією"
+    },
+    {
+      "cue": 874,
+      "start": 7506.5,
+      "end": 7509.672,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording",
+        "wrong technical term"
+      ],
+      "message": "The translation 'свердління плюс молоток' is a literal translation of 'drill plus hammer'. For power tools, the correct terms are 'свердління з ударом' or 'свердління та удар'.",
+      "source_text": "It only has drill plus hammer and only hammer,",
+      "text": "Тут є тільки свердління плюс молоток і тільки молоток,",
+      "suggested_uk": "Тут є тільки свердління з ударом і тільки удар,"
+    },
+    {
+      "cue": 883,
+      "start": 7673.46,
+      "end": 7676.78,
+      "timestamp": "02:07:53,460 --> 02:07:56,780",
+      "severity": "medium",
+      "code": "REPEATED_WORD",
+      "source": "deterministic",
+      "message": "Repeated adjacent word: “стільки”.",
+      "text": "взялося стільки грошей, щоб купити стільки стільки цементу колись?"
+    },
+    {
+      "cue": 883,
+      "start": 7673.46,
+      "end": 7676.78,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording",
+        "grammar"
+      ],
+      "message": "Repetition of 'стільки' (so much so much) makes the sentence sound unnatural and clumsy.",
+      "source_text": "I have enough money to buy so much cement back in the day?",
+      "text": "взялося стільки грошей, щоб купити стільки стільки цементу колись?",
+      "suggested_uk": "взялося стільки грошей, щоб купити стільки цементу колись?"
+    },
+    {
+      "cue": 903,
+      "start": 7872.44,
+      "end": 7875.78,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "The phrase 'не звалюю лайно' is a literal translation of 'take a crap'. In Ukrainian, 'звалювати' is used for things like debris or wood. For human waste, 'зригнути' or 'срати' (vulgar) or 'зносити' is used, but 'зливати' (from the previous cue) or 'скидати' is more natural for the context of a sink. However, 'звалювати' is simply incorrect here.",
+      "source_text": "take a crap literally in the sink, then it's pretty",
+      "text": "не звалюю лайно буквально в раковину, все буде гаразд.",
+      "suggested_uk": "не скидаю лайно буквально в раковину, все буде гаразд."
+    },
+    {
+      "cue": 908,
+      "start": 7890.12,
+      "end": 7896.47,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "unnatural wording"
+      ],
+      "message": "Grammatical error: 'це залізиста порода' should be 'це залізиста порода' (feminine) or 'це залізистий камінь' (masculine). Also, 'iron rock' is better translated as 'залізна порода'.",
+      "source_text": "And locally we call this thing iron rock because it's extremely hard to drill cut or",
+      "text": "А місцеві називають це залізиста порода, бо її надзвичайно важко свердлити, різати чи",
+      "suggested_uk": "А місцеві називають це залізною породою, бо її надзвичайно важко свердлити, різати чи"
+    },
+    {
+      "cue": 910,
+      "start": 7901.64,
+      "end": 7904.4,
+      "timestamp": "02:11:41,640 --> 02:11:44,400",
+      "severity": "medium",
+      "code": "UNBALANCED_BRACKETS",
+      "source": "deterministic",
+      "message": "Unbalanced brackets in translated cue.",
+      "text": "Ось чому я сказав, хлопче,[ що можу вибрати їх прямо"
+    },
+    {
+      "cue": 910,
+      "start": 7901.64,
+      "end": 7904.4,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "untranslated text"
+      ],
+      "message": "There is a stray comma and a bracket '[', which looks like a typo/artifact. Also, 'pick them about' is a bit of a garbled phrase in English, but the Ukrainian translation 'вибрати їх прямо' is awkward in this context.",
+      "source_text": "That's why I said, boy, I can pick them about",
+      "text": "Ось чому я сказав, хлопче,[ що можу вибрати їх прямо",
+      "suggested_uk": "Ось чому я сказав, хлопче, що можу вибрати їх прямо"
+    },
+    {
+      "cue": 916,
+      "start": 7924.76,
+      "end": 7928.14,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "wrong technical term"
+      ],
+      "message": "Grammatical error: 'зробити опалубка' is incorrect. It should be 'зробити опалубку' (accusative case).",
+      "source_text": "But we should be able to do the formworks from there to",
+      "text": "Але ми маємо змогти зробити опалубка звідти до",
+      "suggested_uk": "Але ми маємо змогти зробити опалубку звідти до"
+    },
+    {
+      "cue": 919,
+      "start": 7936.52,
+      "end": 7939.21,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "omitted/additional meaning"
+      ],
+      "message": "The translation includes 'окрім ґрунту' (other than soil), which is actually in the next cue (920). This creates a repetition/redundancy error across cues.",
+      "source_text": "the new mix has something to latch onto",
+      "text": "новій сумі було за що зачепитися, окрім ґрунту.",
+      "suggested_uk": "новій сумі було за що зачепитися"
+    },
+    {
+      "cue": 920,
+      "start": 7939.6,
+      "end": 7941.01,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "omitted/additional meaning"
+      ],
+      "message": "The translation 'окрім бруду' is redundant because the previous cue already included 'окрім ґрунту'. Also, 'dirt' in construction context is better translated as 'ґрунт'.",
+      "source_text": "other than dirt.",
+      "text": "окрім бруду.",
+      "suggested_uk": "окрім ґрунту."
+    },
+    {
+      "cue": 922,
+      "start": 8209.38,
+      "end": 8210.63,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar"
+      ],
+      "message": "Missing a full stop or punctuation to match the sentence structure, and 'дратуючи' is an adverb/participle; 'дратувало' (it was annoying) or 'це було дратуючим' is more natural for a completed action.",
+      "source_text": "was annoying.",
+      "text": "було дратуючи",
+      "suggested_uk": "це дратувало."
+    },
+    {
+      "cue": 925,
+      "start": 8257.54,
+      "end": 8261.747,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "'я якось згадав' is a literal translation of 'I kinda remembered'. In Ukrainian, 'я тут згадав' or 'я тут пригадав' sounds more natural for this context.",
+      "source_text": "I kinda remembered I had this stuff left over from the cabin.",
+      "text": "я якось згадав, що в мене залишилося це після хатини.",
+      "suggested_uk": "я тут пригадав, що в мене залишилося це після хатини."
+    },
+    {
+      "cue": 931,
+      "start": 8341.0,
+      "end": 8343.57,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "cross-cue agreement/continuation error"
+      ],
+      "message": "The pronoun 'вона' (she) refers to 'штука' (thing/stuff) from cue 929, but the speaker is talking about 'stuff' (uncountable/masculine concept) or the substance itself. More importantly, the gender agreement is broken because 'stuff' (штука) is feminine, but the substance being described is usually treated as masculine or neuter in this context. However, the main issue is that 'вона' refers to 'штука', but the flow is awkward. Given 'stuff' is 'штука', 'вона' is grammatically okay for 'штука', but 'воно' (it) is more natural for a substance.",
+      "source_text": "And it actually smells pretty good.",
+      "text": "І насправді вона досить непогано пахне.",
+      "suggested_uk": "І насправді воно досить непогано пахне."
+    },
+    {
+      "cue": 932,
+      "start": 8343.66,
+      "end": 8345.53,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "cross-cue agreement/continuation error"
+      ],
+      "message": "Gender mismatch. 'вона' (she) refers to 'штука', but the sentence structure is broken when transitioning to the next cues. If 'it' refers to the 'stuff', it should be 'воно'.",
+      "source_text": "If it's not currently",
+      "text": "Якщо вона зараз не",
+      "suggested_uk": "Якщо воно зараз не"
+    },
+    {
+      "cue": 945,
+      "start": 8388.86,
+      "end": 8391.894,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "The phrase 'ці колоди — ні' is a bit clunky for a subtitle. While understandable, 'ці колоди — ні' sounds like a direct translation of 'these logs don't'. A more natural way to express that the logs are not popular (or don't fit the context of being popular) would be 'хоча ці колоди — ні' or 'хоча, схоже, з цими колодами інакше'. However, given the constraints, 'ці колоди — ні' is acceptable but slightly awkward.",
+      "source_text": "popular. Looks like these logs though don't.",
+      "text": "популярно. Хоча, схоже, ці колоди — ні.",
+      "suggested_uk": "популярно. Хоча, схоже, з цими колодами — ні."
+    },
+    {
+      "cue": 946,
+      "start": 8392.62,
+      "end": 8395.16,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation"
+      ],
+      "message": "The source 'How would they do?' in this context (referring to how people in the area would do something) is likely a fragment of 'How would they do it?' or a question about the method. The translation 'Як би вони це зробили?' is a literal translation of a conditional, but in spoken English, this often functions as 'How do they do it?' or 'How would it be done?'. More importantly, the flow into 'Yeah, they have moss' suggests the speaker is pondering the method. The current translation is grammatically okay but the context suggests a slightly different intent.",
+      "source_text": "How would they do? Yeah, they have moss,",
+      "text": "Як би вони це зробили? Так, у них є мох,",
+      "suggested_uk": "Як вони це роблять? Так, у них є мох,"
+    },
+    {
+      "cue": 951,
+      "start": 8405.34,
+      "end": 8411.48,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "unnatural wording"
+      ],
+      "message": "The phrase 'поки колоди вкладаються' is a literal and incorrect translation of 'as the logs set'. In this context, 'set' refers to the wood drying/settling. 'Вкладаються' is used incorrectly here.",
+      "source_text": "Then they just stack it while it's still wet between the logs and between the logs",
+      "text": "Потім просто складають його, поки він ще вологий, між колодами, і поки колоди вкладаються,",
+      "suggested_uk": "Потім просто складають його, поки він ще вологий, між колодами, і поки колоди застигають,"
+    },
+    {
+      "cue": 952,
+      "start": 8411.54,
+      "end": 8413.43,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "unnatural wording"
+      ],
+      "message": "The word 'мох' is placed here as a result of the split, but the English source 'as the logs set the moss dries out' implies the moss is drying. The current segmentation makes the sentence structure awkward across cues 951-953.",
+      "source_text": "as the logs set the",
+      "text": "мох",
+      "suggested_uk": "мох"
+    },
+    {
+      "cue": 957,
+      "start": 8427.46,
+      "end": 8431.79,
+      "severity": "high",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation"
+      ],
+      "message": "The source 'buy desktop' refers to a desktop computer, but in the context of a joke about being lazy and buying something from a convenience store (7-Eleven) to replace a traditional method, 'desktop' is likely a slang or a specific item (possibly a typo for something else in the original audio, but 'комп'ютер' is too literal/heavy). However, the main issue is that 'desktop' in this context is likely a mistranslation of a specific product or a joke about a 'desktop' version of something. Looking at the context of the joke, it's a mistranslation of the intended meaning.",
+      "source_text": "7-Eleven and buy desktop. Works as good.",
+      "text": "7-Eleven і купуємо комп'ютер. Працює так само добре.",
+      "suggested_uk": "7-Eleven і купуємо десктоп. Працює так само добре."
+    },
+    {
+      "cue": 981,
+      "start": 8862.64,
+      "end": 8865.192,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "unnatural wording"
+      ],
+      "message": "The translation 'дах іде' is a literal and unnatural translation of 'comes with a roof'. In Ukrainian, 'comes with' in this context should be expressed as 'йде в комплекті' or 'має в комплекті'.",
+      "source_text": "roof. Dude, this is such a good idea.",
+      "text": "дах іде. Чувак, це така крута ідея.",
+      "suggested_uk": "дахом. Чувак, це така крута ідея."
+    },
+    {
+      "cue": 983,
+      "start": 8870.52,
+      "end": 8876.382,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar"
+      ],
+      "message": "The phrase 'При найменше' is a calque from English 'at least'. The correct Ukrainian expression is 'Принаймні'.",
+      "source_text": "but so much better than that, right? At least this won't fall apart after 10 minutes.",
+      "text": "але це набагато краще, чи не так? При найменше, це не розвалиться за 10 хвилин.",
+      "suggested_uk": "але це набагато краще, чи не так? Принаймні це не розвалиться за 10 хвилин."
+    },
+    {
+      "cue": 1003,
+      "start": 9363.14,
+      "end": 9367.92,
+      "timestamp": "02:36:03,140 --> 02:36:07,920",
+      "severity": "medium",
+      "code": "REPEATED_WORD",
+      "source": "deterministic",
+      "message": "Repeated adjacent word: “тиждень”.",
+      "text": "Це сталося десь тиждень тиждень тому на його новому місці роботи."
+    },
+    {
+      "cue": 1003,
+      "start": 9363.14,
+      "end": 9367.92,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "Double 'тиждень' (typo/repetition).",
+      "source_text": "This happened about a week ago at his new workplace.",
+      "text": "Це сталося десь тиждень тиждень тому на його новому місці роботи.",
+      "suggested_uk": "Це сталося десь тиждень тому на його новому місці роботи."
+    },
+    {
+      "cue": 1008,
+      "start": 9380.64,
+      "end": 9383.123,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "unnatural wording"
+      ],
+      "message": "The phrase 'забили всю опалубку разом' is unnatural. One doesn't 'hammer formwork together' in this context; they assemble it or secure it. Also, 'забили' implies driving nails, but the phrasing is clunky.",
+      "source_text": "hammered all the formworks together,",
+      "text": "забили всю опалубку разом,",
+      "suggested_uk": "змонтували всю опалубку,"
+    },
+    {
+      "cue": 1025,
+      "start": 9438.16,
+      "end": 9442.367,
+      "severity": "high",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation",
+        "wrong technical term"
+      ],
+      "message": "The word 'pregnancies' in this context (likely a transcription error for 'precipices', 'projections', or similar structural terms) was translated as 'вигини' (curves/bends), but the translation is nonsensical in the context of a foundation. However, even if 'pregnancies' is the source, 'вигини' is a poor choice. Given the context of a foundation, it's likely a technical error in the source, but the Ukrainian translation 'вигинів' is grammatically and contextually weak.",
+      "source_text": "foundation ended up also having a bunch of those pregnancies.",
+      "text": "фундамент теж виявився з купою цих вигинів.",
+      "suggested_uk": "фундамент теж виявився з купою цих виступів."
+    },
+    {
+      "cue": 1027,
+      "start": 9447.04,
+      "end": 9448.61,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "The phrase 'у прямий режим' is a literal translation of 'into straight mode' which sounds unnatural in Ukrainian when describing a physical structure/foundation. It should describe the shape/alignment.",
+      "source_text": "into straight mode.",
+      "text": "у прямий режим.",
+      "suggested_uk": "у пряму лінію."
+    },
+    {
+      "cue": 1032,
+      "start": 9466.48,
+      "end": 9469.721,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar"
+      ],
+      "message": "The phrase 'швидко зроблю зробити' is a grammatical error (double verb construction: 'will do to do').",
+      "source_text": "I'm just quickly gonna do the next thing before",
+      "text": "Зараз швидко зроблю зробити наступну справу, перш ніж",
+      "suggested_uk": "Зараз швидко зроблю наступну справу, перш ніж"
+    },
+    {
+      "cue": 1034,
+      "start": 9529.6,
+      "end": 9531.11,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "unnatural wording"
+      ],
+      "message": "The translation 'Гаразд, з цим' is an incomplete fragment that doesn't flow into the next cue 'ми розібралися' (we dealt with it). It creates a broken sentence structure.",
+      "source_text": "Okay, that",
+      "text": "Гаразд, з цим",
+      "suggested_uk": "Гаразд, тепер"
+    },
+    {
+      "cue": 1036,
+      "start": 9536.0,
+      "end": 9537.586,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "In the context of a task, 'annoying' is better translated as 'дратівливою' or 'набридливою' rather than 'нудною' (which means boring).",
+      "source_text": "This part was annoying,",
+      "text": "Ця частина була нудною,",
+      "suggested_uk": "Ця частина була набридливою,"
+    },
+    {
+      "cue": 1055,
+      "start": 9595.24,
+      "end": 9598.481,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "cross-cue agreement/continuation error"
+      ],
+      "message": "The phrase 'вона не впала на мене' (she didn't fall on me) uses the past tense, which is grammatically incorrect for a future possibility/intent. It should be 'вона не впала б' (subjunctive) or 'вона не впала б на мене' to match the context of 'щоб' (so that). However, given the flow, 'щоб вона не впала на мене' is the intended meaning, but the tense is wrong.",
+      "source_text": "it doesn't fall on me because while I'm here at",
+      "text": "вона не впала на мене, бо поки я тут, біля",
+      "suggested_uk": "вона не впала б на мене, бо поки я тут, біля"
+    },
+    {
+      "cue": 1056,
+      "start": 9601.18,
+      "end": 9602.43,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "broken Ukrainian grammar",
+        "cross-cue agreement/continuation error"
+      ],
+      "message": "The phrase 'кам'яна стіна' is in the nominative case, but it must be in the genitive case to follow 'біля' (near/by) from the previous cue. It should be 'кам'яної стіни'.",
+      "source_text": "the stone wall",
+      "text": "кам'яна стіна",
+      "suggested_uk": "кам'яної стіни"
+    },
+    {
+      "cue": 1057,
+      "start": 9603.1,
+      "end": 9608.32,
+      "timestamp": "02:40:03,100 --> 02:40:08,320",
+      "severity": "medium",
+      "code": "REPEATED_WORD",
+      "source": "deterministic",
+      "message": "Repeated adjacent word: “якщо”.",
+      "text": "вона насправді вища за мене, тож якщо якщо ця штука впаде на мене, то я стану"
+    },
+    {
+      "cue": 1057,
+      "start": 9603.1,
+      "end": 9608.32,
+      "severity": "low",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "unnatural wording"
+      ],
+      "message": "Double 'якщо' (якщо якщо) is a typo/stutter in the translation. It should be just one 'якщо'.",
+      "source_text": "is actually higher than I am, so if that thing falls on me then I'm my",
+      "text": "вона насправді вища за мене, тож якщо якщо ця штука впаде на мене, то я стану",
+      "suggested_uk": "насправді вища за мене, тож якщо ця штука впаде на мене, то я стану"
+    },
+    {
+      "cue": 1059,
+      "start": 9612.7,
+      "end": 9616.36,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation"
+      ],
+      "message": "The speaker says 'become one of those' referring to the food (pancakes), but the translation 'одним із них' (one of them - masculine) refers to people. It should be 'одним із цих [речей/смаколиків]' or simply 'одним із них' if referring to pancakes, but 'одним із них' in Ukrainian sounds like a person. Better to use 'одним із цих' or 'одним із таких'.",
+      "source_text": "Pancakes, I love that stuff. Definitely don't wanna become one of those.",
+      "text": "Млинці, обожнюю таке. Тож точно не хочу стати одним із них.",
+      "suggested_uk": "Млинці, обожнюю таке. Точно не хочу стати одним із таких."
+    },
+    {
+      "cue": 1060,
+      "start": 9616.42,
+      "end": 9620.42,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation"
+      ],
+      "message": "'phone works' is likely a transcription error for 'foundation works' or similar in the source, but 'телефонні роботи' (phone works) makes no sense in the context of a stone wall and curing. However, even if we follow the source, 'закінчимо телефонні роботи' is a literal and awkward translation. Given the context of 'curing', it's likely 'foundation works'.",
+      "source_text": "But and if I somehow survive and we finish the phone works,",
+      "text": "Але якщо я якось виживу і ми закінчимо телефонні роботи,",
+      "suggested_uk": "Але якщо я якось виживу і ми закінчимо роботи з фундаментом,"
+    },
+    {
+      "cue": 1061,
+      "start": 9620.48,
+      "end": 9624.19,
+      "severity": "medium",
+      "code": "LLM_QUALITY",
+      "source": "llm",
+      "categories": [
+        "mistranslation"
+      ],
+      "message": "'curing season' refers to the period when concrete/mortar is curing. 'сезону застигання' is a literal and incorrect term. It should be 'періоду застигання' or 'процесу застигання'.",
+      "source_text": "then we need to pour everything after the curing",
+      "text": "тоді нам треба буде залити все після сезону застигання.",
+      "suggested_uk": "тоді нам треба буде залити все після завершення застигання."
+    }
+  ],
+  "verdict": "WARN",
+  "reason": "translation-quality issues need review"
+}

@@ -1,0 +1,27 @@
+{
+  "source_cues": 1072,
+  "translated_cues": 1072,
+  "timing_mismatch_count": 0,
+  "timing_mismatch_cues": [],
+  "median_translation_char_ratio": 0.94,
+  "p90_translation_char_ratio": 1.25,
+  "maximum_translation_char_ratio": 3.0,
+  "strong_alignment_risk_cues": 0,
+  "suspects": [],
+  "short_fragment_ratio_notes": [
+    {
+      "cue": 992,
+      "start": 9316.44,
+      "end": 9317.69,
+      "source_chars": 3,
+      "translated_chars": 9,
+      "char_ratio": 3.0,
+      "source": "The",
+      "translated": "Кількість"
+    }
+  ],
+  "unchanged_copythrough_cues": 0,
+  "unchanged_copythrough_suspects": [],
+  "verdict": "PASS",
+  "reason": "no strong structural or copy-through warning detected"
+}

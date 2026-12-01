@@ -1,0 +1,44 @@
+{
+  "text": "While I was picking up Superman, my favorite believer, it's quite the stuff as well.",
+  "language": "en",
+  "mode": "intended",
+  "longform_strategy": "continuation",
+  "duration": 10,
+  "processing_time": 15.9906,
+  "words": [
+    {"word": "While", "start": 3.72, "end": 4.04},
+    {"word": "I", "start": 4.04, "end": 4.2},
+    {"word": "was", "start": 4.2, "end": 4.3},
+    {"word": "picking", "start": 4.3, "end": 4.44},
+    {"word": "up", "start": 4.44, "end": 4.66},
+    {"word": "Superman,", "start": 4.66, "end": 4.9},
+    {"word": "my", "start": 5.14, "end": 5.22},
+    {"word": "favorite", "start": 5.22, "end": 5.5},
+    {"word": "believer,", "start": 5.5, "end": 6.16},
+    {"word": "it's", "start": 6.7, "end": 6.82},
+    {"word": "quite", "start": 6.82, "end": 6.95},
+    {"word": "the", "start": 6.95, "end": 7.2},
+    {"word": "stuff", "start": 7.2, "end": 7.28},
+    {"word": "as", "start": 8.22, "end": 8.35},
+    {"word": "well.", "start": 8.35, "end": 8.56}
+  ],
+  "chunks": [
+    {"index": 0, "start": 0, "end": 10, "text": "While I was picking up Superman, my favorite believer, it's quite the stuff as well.", "context": "", "is_last": true, "words": [
+      {"word": "While", "start": 3.72, "end": 4.04},
+      {"word": "I", "start": 4.04, "end": 4.2},
+      {"word": "was", "start": 4.2, "end": 4.3},
+      {"word": "picking", "start": 4.3, "end": 4.44},
+      {"word": "up", "start": 4.44, "end": 4.66},
+      {"word": "Superman,", "start": 4.66, "end": 4.9},
+      {"word": "my", "start": 5.14, "end": 5.22},
+      {"word": "favorite", "start": 5.22, "end": 5.5},
+      {"word": "believer,", "start": 5.5, "end": 6.16},
+      {"word": "it's", "start": 6.7, "end": 6.82},
+      {"word": "quite", "start": 6.82, "end": 6.95},
+      {"word": "the", "start": 6.95, "end": 7.2},
+      {"word": "stuff", "start": 7.2, "end": 7.28},
+      {"word": "as", "start": 8.22, "end": 8.35},
+      {"word": "well.", "start": 8.35, "end": 8.56}
+    ]}
+  ]
+}

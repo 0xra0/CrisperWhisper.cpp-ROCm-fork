@@ -1,0 +1,87 @@
+name: Native C++
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "CMakeLists.txt"
+      - "include/**"
+      - "src/**"
+      - "tests/cpp/**"
+      - "tests/*.py"
+      - "tools/**"
+      - "requirements-convert.txt"
+      - "benchmarks/**"
+      - "cmake/**"
+      - "patches/**"
+      - "scripts/build.ps1"
+      - "scripts/build.sh"
+      - ".github/workflows/native.yml"
+  pull_request:
+    paths:
+      - "CMakeLists.txt"
+      - "include/**"
+      - "src/**"
+      - "tests/cpp/**"
+      - "tests/*.py"
+      - "tools/**"
+      - "requirements-convert.txt"
+      - "benchmarks/**"
+      - "cmake/**"
+      - "patches/**"
+      - "scripts/build.ps1"
+      - "scripts/build.sh"
+      - ".github/workflows/native.yml"
+
+jobs:
+  converter-tests:
+    runs-on: ubuntu-22.04
+    name: Converter metadata / Python 3.12
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-convert.txt
+      - name: Install conversion dependencies
+        run: python -m pip install -r requirements-convert.txt
+      - name: Test converter metadata
+        run: python -m unittest discover -s tests -p "test_*.py"
+
+  cpu-build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-22.04, windows-latest]
+        cpu-profile: [portable, balance, fast]
+    runs-on: ${{ matrix.os }}
+    name: CPU ${{ matrix.cpu-profile }} / ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Configure
+        run: >-
+          cmake -S . -B build
+          -DCRISPERWHISPER_CUDA=OFF
+          -DCRISPERWHISPER_CPU_PROFILE=${{ matrix.cpu-profile }}
+          -DCRISPERWHISPER_BUILD_TESTS=ON
+      - name: Build
+        run: cmake --build build --config Release --parallel
+      - name: Test
+        run: ctest --test-dir build -C Release --output-on-failure
+
+  arm64-build:
+    runs-on: ubuntu-22.04-arm
+    name: ARM64 CPU portable / ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v7
+      - name: Configure
+        run: >-
+          cmake -S . -B build
+          -DCRISPERWHISPER_CUDA=OFF
+          -DCRISPERWHISPER_CPU_PROFILE=portable
+          -DCRISPERWHISPER_BUILD_TESTS=ON
+      - name: Build
+        run: cmake --build build --config Release --parallel
+      - name: Test
+        run: ctest --test-dir build -C Release --output-on-failure
